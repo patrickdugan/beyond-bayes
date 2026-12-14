@@ -40,7 +40,8 @@ See [reproduction instructions](docs/REPRODUCE.md) for all five exact receipts, 
 | Directory | Purpose |
 | --- | --- |
 | [docs/](docs/) | Current research narrative, assessment, formal proof guide and reproducibility |
-| [experiments/bb_cq06/](experiments/bb_cq06/) | Active approximate continuation-memory frontier |
+| [experiments/bb_cq06/](experiments/bb_cq06/) | Exact small-domain optima and first approximate frontier |
+| [experiments/bb_cq07/](experiments/bb_cq07/) | Stronger continuation rate-distortion certificates and adaptive encoders |
 | [archive/ace_v010_cq05/](archive/ace_v010_cq05/) | Complete, byte-identical November 18 research tree including source, results, vectors and old documentation |
 
 The frozen archive retains its original internal paths so source-hashed receipts can replay unchanged. Historical commands now run from that directory. The [original tree](https://github.com/patrickdugan/beyond-bayes/tree/abc89f73d223f00305eb0416a34fe5aee602494d) remains addressable by commit.
@@ -58,9 +59,9 @@ The frozen archive retains its original internal paths so source-hashed receipts
 
 Read the [December research assessment](docs/ASSESSMENT.md) for evidence grades, blockers, and proposed next experiments. The [previous README](https://github.com/patrickdugan/beyond-bayes/blob/abc89f73d223f00305eb0416a34fe5aee602494d/README.md) remains available verbatim at its original commit, including earlier version-specific commands and related-work links.
 
-## Active experiment
+## Active research
 
-[BB-CQ-06 protocol](experiments/bb_cq06/PROTOCOL.md): exact small-domain optima and certified finite-memory bounds under delayed schedule disclosure. [Results](experiments/bb_cq06/RESULTS.md) now give globally optimal small-domain partitions and certified bounds for the 12-slot case. At eight bits the best registered code has excess Brier 0.030263964966722; the exact optimum remains within the certified interval. This development study does not change CQ04's authorization verdict.
+[BB-CQ-06](experiments/bb_cq06/RESULTS.md) gives exact small-domain optima and the first twelve-slot finite-memory bounds. [BB-CQ-07](experiments/bb_cq07/RESULTS.md) improves all eleven nontrivial twelve-slot lower bounds and ten upper bounds. At eight bits the certified excess-Brier interval is [0.006089374949218, 0.028225241740972] (display rounding). Optimized encoders allocate memory by observed Hamming weight; global intermediate optima remain open. Both are finite development studies; CQ04 remains HEADROOM_BLOCKED.
 
 ## License
 

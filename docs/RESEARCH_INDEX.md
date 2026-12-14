@@ -31,6 +31,8 @@ Earlier v0.2 materials: [README](../archive/ace_v010_cq05/history/README_v0_2.md
 
 [BB-CQ-06](../experiments/bb_cq06/PROTOCOL.md) studies the approximate information/risk frontier. Its [results](../experiments/bb_cq06/RESULTS.md) give exact small-domain optima and twelve-slot certified intervals. Code and receipts live with the protocol, independent of historical source hashes.
 
+[BB-CQ-07 protocol](../experiments/bb_cq07/PROTOCOL.md), [results](../experiments/bb_cq07/RESULTS.md) and [exact receipt](../experiments/bb_cq07/results/frontier_v1.json) extend CQ06 with history-specific dual bounds and certified restricted encoder optimization.
+
 ## Separate open proposals at audit time
 
 - [PR #15](https://github.com/patrickdugan/beyond-bayes/pull/15): sharp finite-population audit completeness interval under adversarial omissions.

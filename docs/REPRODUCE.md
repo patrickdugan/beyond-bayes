@@ -60,3 +60,15 @@ cd experiments/bb_cq06
 python -m unittest test_frontier -v
 python frontier.py --check results/frontier_v1.json
 ~~~
+
+## BB-CQ-07
+
+From the repository root:
+
+~~~sh
+cd experiments/bb_cq07
+python -m unittest test_rate_distortion -v
+python rate_distortion.py --check results/frontier_v1.json
+~~~
+
+The [CQ07 result](../experiments/bb_cq07/RESULTS.md) documents the dual certificates, exact integer optimization and predecessor dependencies.
