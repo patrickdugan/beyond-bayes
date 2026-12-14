@@ -158,3 +158,30 @@ jobs:
           name: cq06-frontier-v1
           path: /tmp/cq06-frontier-v1.json
           if-no-files-found: error
+
+  cq07:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: experiments/bb_cq07
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m unittest test_rate_distortion -v
+      - name: Compute or replay CQ07 exact frontier
+        run: |
+          if test -f results/frontier_v1.json; then
+            python rate_distortion.py --check results/frontier_v1.json
+          else
+            python rate_distortion.py --output /tmp/cq07-frontier-v1.json
+            python -c 'import json; r=json.load(open("/tmp/cq07-frontier-v1.json")); print("CQ07_META="+json.dumps({k:v for k,v in r.items() if k!="cases"},separators=(",",":"))); [print("CQ07_CASE="+json.dumps(c,separators=(",",":"))) for c in r["cases"]]'
+          fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('experiments/bb_cq07/results/frontier_v1.json') == '' }}
+        with:
+          name: cq07-frontier-v1
+          path: /tmp/cq07-frontier-v1.json
+          if-no-files-found: error
