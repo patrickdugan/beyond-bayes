@@ -33,6 +33,8 @@ Earlier v0.2 materials: [README](../archive/ace_v010_cq05/history/README_v0_2.md
 
 [BB-CQ-07 protocol](../experiments/bb_cq07/PROTOCOL.md), [results](../experiments/bb_cq07/RESULTS.md) and [exact receipt](../experiments/bb_cq07/results/frontier_v1.json) extend CQ06 with history-specific dual bounds and certified restricted encoder optimization.
 
+[BB-CQ-08 protocol](../experiments/bb_cq08/PROTOCOL.md), [results](../experiments/bb_cq08/RESULTS.md), and [receipt](../experiments/bb_cq08/results/pilot_v1.json) test finite learned lookup partitions and decoder approximation on held-out schedule masks. The [native worker](../experiments/bb_cq08/NATIVE_BPD_HANDOFF.md) is an external-checkpoint follow-up.
+
 ## Separate open proposals at audit time
 
 - [PR #15](https://github.com/patrickdugan/beyond-bayes/pull/15): sharp finite-population audit completeness interval under adversarial omissions.

@@ -202,7 +202,7 @@ jobs:
         with:
           python-version: '3.13'
       - run: python -m pip install -r requirements.txt
-      - run: python -m unittest test_gym -v
+      - run: python -m unittest test_gym test_native_contract -v
       - name: Train or replay CQ08 finite decoder gym
         run: |
           if test -f results/pilot_v1.json; then

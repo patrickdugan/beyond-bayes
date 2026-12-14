@@ -72,3 +72,16 @@ python rate_distortion.py --check results/frontier_v1.json
 ~~~
 
 The [CQ07 result](../experiments/bb_cq07/RESULTS.md) documents the dual certificates, exact integer optimization and predecessor dependencies.
+
+## BB-CQ-08
+
+From the repository root, use Python 3.13 and pinned NumPy. Set OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1, and MKL_NUM_THREADS=1 before training.
+
+~~~sh
+cd experiments/bb_cq08
+python -m pip install -r requirements.txt
+python -m unittest test_gym test_native_contract -v
+python gym.py --check results/pilot_v1.json --weights /tmp/cq08-weights.npz
+~~~
+
+See [results](../experiments/bb_cq08/RESULTS.md) for numeric replay criteria and the initial bundle, and [native handoff](../experiments/bb_cq08/NATIVE_BPD_HANDOFF.md) for optional checkpoint-supplied Qwen/Theta work. CI does not load those checkpoints.
