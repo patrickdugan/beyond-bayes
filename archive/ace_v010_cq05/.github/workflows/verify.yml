@@ -1,0 +1,125 @@
+name: ACE research checks
+on:
+  # Active feature proposals are validated by pull requests.
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ace-research-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -v
+      - name: Independent exact continuation-quotient receipt replay
+        run: python benchmark_continuation_quotient.py --check results/continuation_quotient_v1.json
+      - name: Exact revocable Bayesian posterior and prospective-machine receipt replay
+        run: python benchmark_revocable_bayes.py --check results/bb_cq02_exact_v1.json
+      - name: Exact twelve-sentinel amendment memory and risk receipt replay
+        run: python benchmark_amendment_memory.py --check results/bb_cq03_exact_v1.json
+      - name: BB-CQ-04 exact source-only population headroom preflight
+        run: python bb_cq04_exact.py --output /tmp/bb_cq04_exact_preflight.json
+      - name: Replay registered BB-CQ-04 source-frozen exact headroom receipt
+        run: python bb_cq04_exact.py --check results/bb_cq04_exact_v1.json
+      - name: Replay BB-CQ-05 calibrated posterior recovery and disclosure receipt
+        run: python bb_cq05_exact.py --check results/bb_cq05_exact_v1.json
+      - name: Preserve BB-CQ-04 source-frozen local reproduction bundle
+        if: github.event_name == 'pull_request' && github.head_ref == 'research/bb-cq04-headroom-20261118'
+        uses: actions/upload-artifact@v4
+        with:
+          name: bb-cq04-source-bundle
+          path: |
+            bb_cq04_core.py
+            bb_cq04_native.py
+            bb_cq04_exact.py
+            test_bb_cq04_core.py
+            revocable_bayes.py
+            continuation_quotient.py
+            amendment_memory.py
+            research/bb_cq04_protocol.md
+            /tmp/bb_cq04_exact_preflight.json
+          if-no-files-found: error
+          retention-days: 30
+      - run: python benchmark_clusters.py --trials-per-truth 100 --output /tmp/ace-clusters-smoke
+      - run: python exact_source_benchmark.py --output /tmp/ace-exact
+      - run: python quorum_audit.py --output /tmp/ace-quorum.json
+      - run: python demo_witnessed.py --output /tmp/ace-witness.json
+      - name: Replay witnessed certificate against pinned demo values
+        run: |
+          python verify_witnessed.py /tmp/ace-witness.json \
+            --expected-protocol 0e0f0962d842116796eb4afeaefeb0b77367a109cccb18ebe919f0b755cb4777 \
+            --expected-policy 313640a768e64959de8ce0bb86c90566561d7267053fa2230f5dc525926ef15c \
+            --expected-challenge 8c7b7b5f1f44d9e32e493f85a6a5fddb \
+            --expected-epoch 0 \
+            --expected-previous-digest 0000000000000000000000000000000000000000000000000000000000000000
+      - name: Replay pinned synthetic v2 clustered authorization
+        run: |
+          python demo_clustered.py --output /tmp/ace-clustered.json --pins /tmp/ace-pins.json
+          python - <<'PYCLI'
+          import json,subprocess,sys
+          pins=json.load(open('/tmp/ace-pins.json'))
+          args=[sys.executable,'verify_clustered.py','/tmp/ace-clustered.json']
+          for key,value in pins.items():
+              args.extend(('--'+key.replace('_','-'),str(value)))
+          result=subprocess.run(args,check=True,capture_output=True,text=True)
+          assert json.loads(result.stdout)['authorized']
+          PYCLI
+      - run: python adversarial_benchmark.py --trials-per-truth 50 --output /tmp/ace-smoke
+      - run: python demo_anchor.py --output /tmp/ace-anchor.json
+      - name: Replay pinned synthetic anchor certificate
+        run: |
+          python verify_anchor.py /tmp/ace-anchor.json \
+            --expected-policy bd9629f168a71ef6eec8e64c828bc186dbf6324de3b1f86d26bb8fe2ea1c7c85 \
+            --expected-witness-id notary-0 --expected-sequence 1 \
+            --expected-previous-digest 758e88c8dfddfbd7b1a6ceb453a9de211cabfa1b0f0bfa504e88738801489b03
+      - name: Replay pinned v0.8 campaign consumption certificate
+        run: |
+          python demo_campaign.py --output /tmp/ace-campaign.json --pins /tmp/ace-campaign-pins.json
+          python verify_campaign.py /tmp/ace-campaign.json --pins /tmp/ace-campaign-pins.json
+      - name: Smoke-test campaign-wide alpha spending benchmark
+        run: python benchmark_campaign.py --trials 2000 --seed 8208 --output /tmp/ace-campaign-benchmark.json
+      - name: Replay pinned synthetic v0.9 root budget grant
+        run: |
+          python demo_scope.py --output /tmp/ace-root.json --pins /tmp/ace-root-pins.json
+          python verify_scope.py /tmp/ace-root.json --pins /tmp/ace-root-pins.json
+      - name: Smoke-test root-scope error accounting
+        run: python benchmark_scope.py --trials 2000 --seed 9209 --output /tmp/ace-root-benchmark.json
+      - name: Replay v0.10 attested instrument start and signed measurements
+        run: |
+          python demo_measurement.py --output /tmp/ace-v10-measurement.json --pins /tmp/ace-v10-pins.json
+          python verify_measurement.py /tmp/ace-v10-measurement.json --pins /tmp/ace-v10-pins.json
+      - name: Measure adversarial prestart peeking and honest sampling
+        run: python benchmark_measurement.py --trials 5000 --seed 1010 --output /tmp/ace-v10-benchmark.json
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          use-mathlib-cache: 'false'
+      - name: Kernel check ACE theorems
+        run: |
+          for file in lean/ACE/*.lean; do
+            lean "$file"
+          done
+      - name: Reject sorry and unsafe proof placeholders
+        run: |
+          if grep -nE '\b(sorry|axiom|unsafe)\b' lean/ACE/*.lean | grep -v '^$'; then
+            echo 'Inspect proof file for unproved assumptions or unsafe declarations.'
+            exit 1
+          fi

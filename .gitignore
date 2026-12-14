@@ -7,3 +7,8 @@ __pycache__/
 *.db
 *.db-*
 .DS_Store
+
+# Lean build artifacts
+.lake/
+*.olean
+*.ilean

@@ -16,11 +16,16 @@ concurrency:
 jobs:
   python:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: archive/ace_v010_cq05
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - name: Verify immutable archive tree
+        run: test "$(git rev-parse HEAD:archive/ace_v010_cq05)" = 45b100b2707593c4d77e01c640e502273b8ae740
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -v
       - name: Independent exact continuation-quotient receipt replay
@@ -41,14 +46,14 @@ jobs:
         with:
           name: bb-cq04-source-bundle
           path: |
-            bb_cq04_core.py
-            bb_cq04_native.py
-            bb_cq04_exact.py
-            test_bb_cq04_core.py
-            revocable_bayes.py
-            continuation_quotient.py
-            amendment_memory.py
-            research/bb_cq04_protocol.md
+            archive/ace_v010_cq05/bb_cq04_core.py
+            archive/ace_v010_cq05/bb_cq04_native.py
+            archive/ace_v010_cq05/bb_cq04_exact.py
+            archive/ace_v010_cq05/test_bb_cq04_core.py
+            archive/ace_v010_cq05/revocable_bayes.py
+            archive/ace_v010_cq05/continuation_quotient.py
+            archive/ace_v010_cq05/amendment_memory.py
+            archive/ace_v010_cq05/research/bb_cq04_protocol.md
             /tmp/bb_cq04_exact_preflight.json
           if-no-files-found: error
           retention-days: 30
@@ -104,6 +109,9 @@ jobs:
         run: python benchmark_measurement.py --trials 5000 --seed 1010 --output /tmp/ace-v10-benchmark.json
   lean:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: archive/ace_v010_cq05
     steps:
       - uses: actions/checkout@v4
       - uses: leanprover/lean-action@v1
@@ -123,3 +131,91 @@ jobs:
             echo 'Inspect proof file for unproved assumptions or unsafe declarations.'
             exit 1
           fi
+
+  cq06:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: experiments/bb_cq06
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m unittest test_frontier -v
+      - name: Compute or replay exact frontier
+        run: |
+          if test -f results/frontier_v1.json; then
+            python frontier.py --check results/frontier_v1.json
+          else
+            python frontier.py --output /tmp/cq06-frontier-v1.json
+            python -c 'import json; print("CQ06_RECEIPT="+json.dumps(json.load(open("/tmp/cq06-frontier-v1.json")),separators=(",",":")))'
+          fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('experiments/bb_cq06/results/frontier_v1.json') == '' }}
+        with:
+          name: cq06-frontier-v1
+          path: /tmp/cq06-frontier-v1.json
+          if-no-files-found: error
+
+  cq07:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: experiments/bb_cq07
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m unittest test_rate_distortion -v
+      - name: Compute or replay CQ07 exact frontier
+        run: |
+          if test -f results/frontier_v1.json; then
+            python rate_distortion.py --check results/frontier_v1.json
+          else
+            python rate_distortion.py --output /tmp/cq07-frontier-v1.json
+            python -c 'import json; r=json.load(open("/tmp/cq07-frontier-v1.json")); print("CQ07_META="+json.dumps({k:v for k,v in r.items() if k!="cases"},separators=(",",":"))); [print("CQ07_CASE="+json.dumps(c,separators=(",",":"))) for c in r["cases"]]'
+          fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('experiments/bb_cq07/results/frontier_v1.json') == '' }}
+        with:
+          name: cq07-frontier-v1
+          path: /tmp/cq07-frontier-v1.json
+          if-no-files-found: error
+
+  cq08:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    defaults:
+      run:
+        working-directory: experiments/bb_cq08
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest test_gym test_native_contract -v
+      - name: Train or replay CQ08 finite decoder gym
+        run: |
+          if test -f results/pilot_v1.json; then
+            python gym.py --check results/pilot_v1.json --weights /tmp/cq08-weights.npz
+          else
+            python gym.py --output /tmp/cq08-pilot.json --weights /tmp/cq08-weights.npz
+            python -c 'import json; r=json.load(open("/tmp/cq08-pilot.json")); print("CQ08_META="+json.dumps({k:v for k,v in r.items() if k!="cases"},separators=(",",":"))); [print("CQ08_CASE="+json.dumps(c,separators=(",",":"))) for c in r["cases"]]'
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cq08-decoder-bundle
+          path: |
+            /tmp/cq08-weights.npz
+            /tmp/cq08-pilot.json
+            experiments/bb_cq08/results/pilot_v1.json
+          if-no-files-found: error
