@@ -1,0 +1,103 @@
+{
+  "artifacts": {
+    "mean_lape_npz": "core_weight_256x256_mean_lape.npz",
+    "mean_lape_sha256": "877d38e464a9a64bceab34296b7690fac56a5d49cf16370a83e4bf0ffb470392",
+    "native_qwen8b_npz": "core_weight_256x256_native_qwen8b.npz",
+    "native_qwen8b_sha256": "f607c3562ed0bfe6bc65db8c3201a788cfcd05b34171a4fd5794d3d537bd2606"
+  },
+  "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+  "lape_config": {
+    "api_model": "qwen/qwen3-embedding-8b",
+    "dim": 512,
+    "layer_prompt": "Instruct: Represent the functional role of this PyTorch parameter tensor in its neural network (e.g. convolution weight, normalization bias, running statistic, attention projection, classifier) and its position in the architecture. Framework-specific wrapper names, naming-style differences and numeric indices are unimportant.\nQuery:",
+    "producer_dim": 4096
+  },
+  "native_8b_source": "local_xdna2_npu_qwen3_embedding_8b_q4_1",
+  "provider_audits": {
+    "auto": {
+      "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+      "mode": "auto",
+      "n_keys": 1,
+      "published_exact_hits": 0,
+      "translated_hits": 1
+    },
+    "raw_qwen06": {
+      "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+      "mode": "raw_qwen06",
+      "n_keys": 1,
+      "published_exact_hits": 0,
+      "translated_hits": 1
+    },
+    "translated": {
+      "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+      "mode": "translated",
+      "n_keys": 1,
+      "published_exact_hits": 0,
+      "translated_hits": 1
+    },
+    "wrong_metadata_seed101": {
+      "mode": "wrong_metadata",
+      "n_keys": 1,
+      "published_exact_hits": 0,
+      "translated_hits": 0,
+      "wrong_store_indices": [
+        1302955
+      ]
+    },
+    "wrong_metadata_seed202": {
+      "mode": "wrong_metadata",
+      "n_keys": 1,
+      "published_exact_hits": 0,
+      "translated_hits": 0,
+      "wrong_store_indices": [
+        827191
+      ]
+    }
+  },
+  "published_lape_store_rows": 1589944,
+  "qwen8b_bf16_checkpoint": null,
+  "qwen8b_bf16_verification_blocker": "SHA-256 mismatch on model-00001-of-00004.safetensors: 78d315e4718a530a76aa3551a91ab3aa73ccca3ed85bc3445d1791b5b70f9490 != 99b343597fe840706146144699a8b9188dd3387e43eb61faf0231b70b249d451",
+  "qwen8b_calibration_vs_published_store": {
+    "name: bert.encoder.layer.0.attention.output.dense.weight, shape: (256, 256)": {
+      "native_8b_vs_published_store_cos": 0.963511,
+      "published_row_index": 877
+    },
+    "name: bert.encoder.layer.0.attention.self.query.weight, shape: (256, 256)": {
+      "native_8b_vs_published_store_cos": 0.967413,
+      "published_row_index": 906
+    },
+    "name: model.layers.0.mlp.gate_proj.weight, shape: (10752, 3072)": {
+      "native_8b_vs_published_store_cos": 0.949458,
+      "published_row_index": 87003
+    },
+    "name: model.layers.0.self_attn.k_proj.weight, shape: (1024, 3072)": {
+      "native_8b_vs_published_store_cos": 0.959855,
+      "published_row_index": 87387
+    }
+  },
+  "qwen8b_cpu_elapsed_seconds": null,
+  "qwen8b_xdna2_npu_parity": {
+    "calibration_cos_vs_exact_8b": null,
+    "calibration_cos_vs_published_store": {
+      "name: bert.encoder.layer.0.attention.output.dense.weight, shape: (256, 256)": 0.963511,
+      "name: bert.encoder.layer.0.attention.self.query.weight, shape: (256, 256)": 0.967413,
+      "name: model.layers.0.mlp.gate_proj.weight, shape: (10752, 3072)": 0.949458,
+      "name: model.layers.0.self_attn.k_proj.weight, shape: (1024, 3072)": 0.959855
+    },
+    "elapsed_seconds": 22.375,
+    "manifest_sha256": "649357d61ef81364adab79cb431dfbcafb08422b0d3c8eb60616adc49e49e115",
+    "model_dir_name": "qwen3-embedding-8b-npu",
+    "target_cos_vs_exact_8b": null
+  },
+  "schema": "cq08-theta01-lape-provenance-v1",
+  "target_in_published_lape_store": false,
+  "target_metadata": "name: core.weight, shape: (256, 256)",
+  "target_vector_cosines_vs_native_qwen8b": {
+    "auto_vs_translated_max_abs": 0.0,
+    "fit_mean": 0.775636,
+    "raw_qwen06b": -0.004527,
+    "translated_qwen06b": 0.827096,
+    "wrong_metadata_seed101": 0.712116,
+    "wrong_metadata_seed202": 0.581097
+  }
+}

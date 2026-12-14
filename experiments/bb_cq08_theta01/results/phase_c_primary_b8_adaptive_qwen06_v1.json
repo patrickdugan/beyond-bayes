@@ -1,0 +1,2999 @@
+{
+  "cq04_authorization": "HEADROOM_BLOCKED",
+  "device": "cuda",
+  "feature_kind": "qwen3_embedding_0.6b",
+  "n_runs": 30,
+  "runs": [
+    {
+      "adaptation_parameters": 0,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "frozen",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 0.0,
+      "core_delta_rel_frob": 0.0,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "9a0b7cea75cdadd36d31bbff8599fc61db69a473af3bc680bad12bab5a4bf583",
+      "device": "cuda",
+      "elapsed_seconds": 0.0,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 0,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 123358720,
+      "max_cuda_reserved_bytes": 134217728,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 0,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "frozen_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.5305385589599609,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.5586788991259559
+        },
+        "test": {
+          "A_sampled": 0.5317491292953491,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.5599459777443012
+        },
+        "train": {
+          "A_sampled": 0.5320287346839905,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.560278354113052
+        }
+      },
+      "seed": 101,
+      "steps": 0,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 67.41,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11199.0,
+        "n_samples": 2,
+        "peak_rss_bytes": 1296420864,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [],
+      "trainable_parameters": 0,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 0,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "head",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 0.0,
+      "core_delta_rel_frob": 0.0,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "c275a778d14a74221e72c0e3ef37f05e61afb1f39df9bb6bc85460e3bbd6c1be",
+      "device": "cuda",
+      "elapsed_seconds": 10.172,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 771,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 157979136,
+      "max_cuda_reserved_bytes": 169869312,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 0,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "head_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.41112977266311646,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.4392701128291114
+        },
+        "test": {
+          "A_sampled": 0.4146493673324585,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.44284621578141053
+        },
+        "train": {
+          "A_sampled": 0.4165317118167877,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.44478133124584923
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 67.69,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11241.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 1522294784,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.490422,
+        0.47865,
+        0.447133,
+        0.414626
+      ],
+      "trainable_parameters": 771,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "direct",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 74.124802,
+      "core_delta_rel_frob": 46.391474,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "e4a7da8e5d3e1c21cb1c7de7886bbf6eafa7501108e219b6afd0ce66279f6942",
+      "device": "cuda",
+      "elapsed_seconds": 11.625,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 771,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 158568960,
+      "max_cuda_reserved_bytes": 169869312,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "direct_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.1160050481557846,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.14414538832177953
+        },
+        "test": {
+          "A_sampled": 0.11861534416675568,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.14681219261570772
+        },
+        "train": {
+          "A_sampled": 0.10990823060274124,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.13815785003180275
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 71.75,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11241.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 1535217664,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.343796,
+        0.212213,
+        0.137453,
+        0.106087
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 8192,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "direct",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 86.037849,
+      "core_delta_rel_frob": 53.84733,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "f177e8de5bab44e4186670e175dedec8be016315701c108395e95deaef89d89c",
+      "device": "cuda",
+      "elapsed_seconds": 7.875,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 771,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 158634496,
+      "max_cuda_reserved_bytes": 169869312,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 16,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "direct_r16_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.11467798799276352,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.14281832815875845
+        },
+        "test": {
+          "A_sampled": 0.11832434684038162,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.14652119528933366
+        },
+        "train": {
+          "A_sampled": 0.10749770700931549,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.135747326438377
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 71.19,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11241.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 1533898752,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.301344,
+        0.216396,
+        0.134077,
+        0.110921
+      ],
+      "trainable_parameters": 8963,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "randsub",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 5.352107,
+      "core_delta_rel_frob": 3.34965,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "26e94fd2c6380ae632a5166ce074e84bd6e1b33df629e42c06f741791943f6b2",
+      "device": "cuda",
+      "elapsed_seconds": 10.125,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 771,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 1232310784,
+      "max_cuda_reserved_bytes": 1243611136,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "randsub_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.34013211727142334,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.36827245743741827
+        },
+        "test": {
+          "A_sampled": 0.34052392840385437,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.3687207768528064
+        },
+        "train": {
+          "A_sampled": 0.34236687421798706,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3706164936470486
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 69.81,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 12265.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 4245499904,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.489118,
+        0.473494,
+        0.421746,
+        0.338046
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "metadata": "name: core.weight, shape: (256, 256)",
+        "mode": "native_qwen3_embedding_8b_npu",
+        "provenance": "lape_provenance_v1.json (Qwen/Qwen3-Embedding-8B XDNA2 NPU Q4_1, cal cos 0.9495-0.9674)",
+        "sha256": "f607c3562ed0bfe6bc65db8c3201a788cfcd05b34171a4fd5794d3d537bd2606"
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 23.584578,
+      "core_delta_rel_frob": 14.760557,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "482cfd387160ae9a8aa88e57bfc27acaaafa73c7b332a3e3085652045c1c4b6e",
+      "device": "cuda",
+      "elapsed_seconds": 132.843,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 3.7311692722141743e-06,
+        "analytic": -4.991301102563739e-05,
+        "epsilon": 0.01,
+        "finite_difference": -5.364418029785156e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_native_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.28497129678726196,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3131116369532569
+        },
+        "test": {
+          "A_sampled": 0.28238266706466675,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.3105795155136188
+        },
+        "train": {
+          "A_sampled": 0.28450849652290344,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.31275811595196495
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 72.38,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13615.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 6005809152,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.485804,
+        0.461264,
+        0.37376,
+        0.270495
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "translated",
+        "n_keys": 1,
+        "provider_mode": "translated",
+        "published_exact_hits": 0,
+        "translated_hits": 1
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 25.67256,
+      "core_delta_rel_frob": 16.067333,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "ff436d184ed2c0b14f184ea53b6beb00f594ba41d3b33e60d86c3d60f80efacf",
+      "device": "cuda",
+      "elapsed_seconds": 135.75,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 3.3099931897595525e-06,
+        "analytic": -2.351209695916623e-05,
+        "epsilon": 0.01,
+        "finite_difference": -2.682209014892578e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_translated_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.28500381112098694,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.31314415128698186
+        },
+        "test": {
+          "A_sampled": 0.2828766703605652,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.3110735188095172
+        },
+        "train": {
+          "A_sampled": 0.285580575466156,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3138301948952175
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.66,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 12933.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 7799590912,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.486041,
+        0.460362,
+        0.371395,
+        0.271518
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "raw_qwen06",
+        "n_keys": 1,
+        "provider_mode": "raw_qwen06",
+        "published_exact_hits": 0,
+        "translated_hits": 1
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 19.462399,
+      "core_delta_rel_frob": 12.180665,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "100458dcf8628952674460c606e37f12e27807f0340bb32f87073eddc580dbb2",
+      "device": "cuda",
+      "elapsed_seconds": 136.125,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 1.5839614206925035e-06,
+        "analytic": -0.00012079325097147375,
+        "epsilon": 0.01,
+        "finite_difference": -0.00011920928955078125
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_raw_qwen06_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.2808436155319214,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3089839556979163
+        },
+        "test": {
+          "A_sampled": 0.2776796817779541,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.30587653022690614
+        },
+        "train": {
+          "A_sampled": 0.27932611107826233,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.30757573050732384
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.0,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 8019595264,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.485068,
+        0.458665,
+        0.371056,
+        0.26551
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "metadata": "name: core.weight, shape: (256, 256)",
+        "mode": "fit_mean_lape_control",
+        "provenance": "PR #326 bridge.npz unit-normalized fit mean",
+        "sha256": "877d38e464a9a64bceab34296b7690fac56a5d49cf16370a83e4bf0ffb470392"
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 22.049601,
+      "core_delta_rel_frob": 13.799882,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "1a7437cad721a6d29118bdf675364a0f97f53ff9b64c8ef1af7bff0fdbbf5df7",
+      "device": "cuda",
+      "elapsed_seconds": 154.5,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 1.7787933757063001e-06,
+        "analytic": -1.2014388630632311e-06,
+        "epsilon": 0.01,
+        "finite_difference": -2.9802322387695312e-06
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_mean_lape_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.2797110676765442,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3078514078425391
+        },
+        "test": {
+          "A_sampled": 0.2772836685180664,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.30548051696701845
+        },
+        "train": {
+          "A_sampled": 0.279275119304657,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3075247387337185
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.78,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 6015213568,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.485343,
+        0.459122,
+        0.369134,
+        0.264555
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "wrong_metadata",
+        "n_keys": 1,
+        "provider_mode": "wrong_metadata",
+        "published_exact_hits": 0,
+        "translated_hits": 0,
+        "wrong_store_indices": [
+          1302955
+        ]
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 24.910944,
+      "core_delta_rel_frob": 15.590671,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "2a3b92dbcb657219ed18f63e518244e51fb091e470ecb37c18ea4724d00e297f",
+      "device": "cuda",
+      "elapsed_seconds": 147.312,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 3.503031621221453e-06,
+        "analytic": -7.994347106432542e-05,
+        "epsilon": 0.01,
+        "finite_difference": -8.344650268554688e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_wrong_metadata_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.2798491418361664,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3079894820021613
+        },
+        "test": {
+          "A_sampled": 0.27678030729293823,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.30497715574189027
+        },
+        "train": {
+          "A_sampled": 0.2786681056022644,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3069177250313259
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.44,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 6311792640,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.485784,
+        0.460747,
+        0.371211,
+        0.262894
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 8192,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "metadata": "name: core.weight, shape: (256, 256)",
+        "mode": "native_qwen3_embedding_8b_npu",
+        "provenance": "lape_provenance_v1.json (Qwen/Qwen3-Embedding-8B XDNA2 NPU Q4_1, cal cos 0.9495-0.9674)",
+        "sha256": "f607c3562ed0bfe6bc65db8c3201a788cfcd05b34171a4fd5794d3d537bd2606"
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 34.556557,
+      "core_delta_rel_frob": 21.627439,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "e9d5ca74df24907995fcac53d7878f3ac0ba1dd1abea4a719fd2ffbe02279a31",
+      "device": "cuda",
+      "elapsed_seconds": 132.859,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 4.9825903261080384e-06,
+        "analytic": -0.0001976732019102201,
+        "epsilon": 0.01,
+        "finite_difference": -0.00020265579223632812
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639912960,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 16,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_native_r16_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.24250999093055725,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.2706503310965522
+        },
+        "test": {
+          "A_sampled": 0.23841406404972076,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.2666109124986728
+        },
+        "train": {
+          "A_sampled": 0.23952347040176392,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.26777308983082543
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.56,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 5994262528,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.479547,
+        0.429581,
+        0.323337,
+        0.221996
+      ],
+      "trainable_parameters": 8963,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 8192,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "translated",
+        "n_keys": 1,
+        "provider_mode": "translated",
+        "published_exact_hits": 0,
+        "translated_hits": 1
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 35.720398,
+      "core_delta_rel_frob": 22.355836,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "e66a3a76646a0eeb36da2d680ab11d5573b619cf886a0638d3e72a1e93be02cd",
+      "device": "cuda",
+      "elapsed_seconds": 149.578,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 1.262756995856762e-06,
+        "analytic": -0.0001562348334118724,
+        "epsilon": 0.01,
+        "finite_difference": -0.00015497207641601562
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639912960,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 16,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_translated_r16_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.24354928731918335,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.2716896274851783
+        },
+        "test": {
+          "A_sampled": 0.23930706083774567,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.2675039092866977
+        },
+        "train": {
+          "A_sampled": 0.24049410223960876,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.2687437216686703
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.5,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 7826780160,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.479355,
+        0.42606,
+        0.322394,
+        0.222378
+      ],
+      "trainable_parameters": 8963,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "metadata": "name: core.weight, shape: (256, 256)",
+        "mode": "native_qwen3_embedding_8b_npu",
+        "provenance": "lape_provenance_v1.json (Qwen/Qwen3-Embedding-8B XDNA2 NPU Q4_1, cal cos 0.9495-0.9674)",
+        "sha256": "f607c3562ed0bfe6bc65db8c3201a788cfcd05b34171a4fd5794d3d537bd2606"
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 9.09733,
+      "core_delta_rel_frob": 5.693621,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "1624b5a87a0cb99e1309f3a0a78997b8d0e2ca4333b2db4176bb595a37964732",
+      "device": "cuda",
+      "elapsed_seconds": 48.907,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 3.0240253181545995e-06,
+        "analytic": 6.004257556924131e-06,
+        "epsilon": 0.01,
+        "finite_difference": 2.9802322387695312e-06
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": false,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 773279744,
+      "max_cuda_reserved_bytes": 786432000,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta200m_native_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.32651257514953613,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.35465291531553106
+        },
+        "test": {
+          "A_sampled": 0.32710328698158264,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.3553001354305347
+        },
+        "train": {
+          "A_sampled": 0.33045512437820435,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.35870474380726586
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.31,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11265.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 3037585408,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "9f638a8a3b106569af12330c0d5ae71d2b91a404b00355d7138804b4f40a5ae4",
+      "theta_model_label": "theta-200M",
+      "theta_total_parameters": 216198784,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.490362,
+        0.478395,
+        0.445453,
+        0.323225
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "translated",
+        "n_keys": 1,
+        "provider_mode": "translated",
+        "published_exact_hits": 0,
+        "translated_hits": 1
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 12.047987,
+      "core_delta_rel_frob": 7.540309,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "13ab2cea8e011577fb4e36f287e698b32769f28f892924a036f48a0c525050f4",
+      "device": "cuda",
+      "elapsed_seconds": 57.328,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 2.3895800040918402e-06,
+        "analytic": 5.3698122428613715e-06,
+        "epsilon": 0.01,
+        "finite_difference": 2.9802322387695312e-06
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": false,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 773279744,
+      "max_cuda_reserved_bytes": 786432000,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta200m_translated_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.3274548053741455,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.35559514554014043
+        },
+        "test": {
+          "A_sampled": 0.3242032527923584,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.35240010124131044
+        },
+        "train": {
+          "A_sampled": 0.3277871012687683,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3560367206978298
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.0,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11265.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 5149057024,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "9f638a8a3b106569af12330c0d5ae71d2b91a404b00355d7138804b4f40a5ae4",
+      "theta_model_label": "theta-200M",
+      "theta_total_parameters": 216198784,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.490354,
+        0.478366,
+        0.445213,
+        0.319277
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "wrong_metadata",
+        "n_keys": 1,
+        "provider_mode": "wrong_metadata",
+        "published_exact_hits": 0,
+        "translated_hits": 0,
+        "wrong_store_indices": [
+          1302955
+        ]
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 9.332222,
+      "core_delta_rel_frob": 5.84063,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "f7b0aec98f3d74408deda91ffe1d111a2bcd7a9342c65a437f63c04641b0b804",
+      "device": "cuda",
+      "elapsed_seconds": 50.594,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 2.2357662601280026e-06,
+        "analytic": -2.2357662601280026e-06,
+        "epsilon": 0.01,
+        "finite_difference": 0.0
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": false,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 773279744,
+      "max_cuda_reserved_bytes": 786432000,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta200m_wrong_metadata_r8_s101",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.33273929357528687,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3608796337412818
+        },
+        "test": {
+          "A_sampled": 0.33212578296661377,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.3603226314155658
+        },
+        "train": {
+          "A_sampled": 0.334419846534729,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3626694659637905
+        }
+      },
+      "seed": 101,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.28,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11265.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 3358273536,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "9f638a8a3b106569af12330c0d5ae71d2b91a404b00355d7138804b4f40a5ae4",
+      "theta_model_label": "theta-200M",
+      "theta_total_parameters": 216198784,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.526731,
+        0.490358,
+        0.478394,
+        0.445533,
+        0.325987
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 0,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "frozen",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 0.0,
+      "core_delta_rel_frob": 0.0,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "6dba31f7237e77bc556922261b0c92ce3c4f678c87fb1a4923ad5691ed6459d4",
+      "device": "cuda",
+      "elapsed_seconds": 0.0,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 0,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 123358720,
+      "max_cuda_reserved_bytes": 134217728,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 0,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "frozen_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.5330923199653625,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.5612326601313575
+        },
+        "test": {
+          "A_sampled": 0.5334254503250122,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.5616222987739643
+        },
+        "train": {
+          "A_sampled": 0.5339984893798828,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.5622481088089444
+        }
+      },
+      "seed": 202,
+      "steps": 0,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.09,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 10633.0,
+        "n_samples": 2,
+        "peak_rss_bytes": 1296879616,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [],
+      "trainable_parameters": 0,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 0,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "head",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 0.0,
+      "core_delta_rel_frob": 0.0,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "7b4a641b4d61d4b2df5346dd025ceac4623f55adebcb208bd3571ec774de5c63",
+      "device": "cuda",
+      "elapsed_seconds": 7.891,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 771,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 157979136,
+      "max_cuda_reserved_bytes": 169869312,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 0,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "head_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.41270214319229126,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.4408424833582862
+        },
+        "test": {
+          "A_sampled": 0.4176595211029053,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.4458563695518573
+        },
+        "train": {
+          "A_sampled": 0.4181522727012634,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.44640189213032494
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.66,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 10675.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 1522294784,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.469198,
+        0.478587,
+        0.460519,
+        0.415797
+      ],
+      "trainable_parameters": 771,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "direct",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 69.576294,
+      "core_delta_rel_frob": 43.458334,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "3416fc507ef990d37e4350f946b1c42c22648a7b0cbd1603ac13a58bbbc77c2a",
+      "device": "cuda",
+      "elapsed_seconds": 9.203,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 771,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 158568960,
+      "max_cuda_reserved_bytes": 169869312,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "direct_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.12279699742794037,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.1509373375939353
+        },
+        "test": {
+          "A_sampled": 0.13084721565246582,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.15904406410141786
+        },
+        "train": {
+          "A_sampled": 0.11835269629955292,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.14660231572861443
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.72,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 10675.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 1534017536,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.358214,
+        0.278044,
+        0.175437,
+        0.117184
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 8192,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "direct",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 80.966942,
+      "core_delta_rel_frob": 50.573094,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "4e1ce84a5c0ee9a00eff012ce58080a0cdddd837971b56150c0123839f532059",
+      "device": "cuda",
+      "elapsed_seconds": 9.296,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 771,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 158634496,
+      "max_cuda_reserved_bytes": 169869312,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 16,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "direct_r16_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.11830301582813263,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.14644335599412756
+        },
+        "test": {
+          "A_sampled": 0.12727202475070953,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.15546887319966157
+        },
+        "train": {
+          "A_sampled": 0.11329422146081924,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.14154384088988076
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 75.19,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 10675.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 1534693376,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.331969,
+        0.246697,
+        0.163415,
+        0.114984
+      ],
+      "trainable_parameters": 8963,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "randsub",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": null,
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 4.988881,
+      "core_delta_rel_frob": 3.116125,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "8a1b258fbc1400b7b185446a8128a75e206c188ab126bba7eb8de7cea7615a68",
+      "device": "cuda",
+      "elapsed_seconds": 12.469,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": null,
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": null,
+      "head_parameters": 771,
+      "latent_numel": null,
+      "max_cuda_allocated_bytes": 1232310784,
+      "max_cuda_reserved_bytes": 1243611136,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "randsub_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.34984728693962097,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3779876271056159
+        },
+        "test": {
+          "A_sampled": 0.3526761531829834,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.38087300163193544
+        },
+        "train": {
+          "A_sampled": 0.3527069091796875,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.380956528608749
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.25,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11699.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 4244840448,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": false,
+      "theta_manifest_sha256": null,
+      "theta_model_label": null,
+      "theta_total_parameters": null,
+      "token_padding_fraction": null,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.468068,
+        0.473421,
+        0.438186,
+        0.353859
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": null,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "metadata": "name: core.weight, shape: (256, 256)",
+        "mode": "native_qwen3_embedding_8b_npu",
+        "provenance": "lape_provenance_v1.json (Qwen/Qwen3-Embedding-8B XDNA2 NPU Q4_1, cal cos 0.9495-0.9674)",
+        "sha256": "f607c3562ed0bfe6bc65db8c3201a788cfcd05b34171a4fd5794d3d537bd2606"
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 28.452559,
+      "core_delta_rel_frob": 17.771869,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "c44c7ad151b2e61d7fef09148bedda394ef712fc01161dd6a81741004139ce16",
+      "device": "cuda",
+      "elapsed_seconds": 136.0,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 1.9231811165809631e-07,
+        "analytic": 5.3451862186193466e-05,
+        "epsilon": 0.01,
+        "finite_difference": 5.364418029785156e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_native_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.2912845015525818,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3194248417185767
+        },
+        "test": {
+          "A_sampled": 0.29498767852783203,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.32318452697678407
+        },
+        "train": {
+          "A_sampled": 0.29384350776672363,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.32209312719578514
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.44,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 6011052032,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.462683,
+        0.460976,
+        0.407916,
+        0.297606
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "translated",
+        "n_keys": 1,
+        "provider_mode": "translated",
+        "published_exact_hits": 0,
+        "translated_hits": 1
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 32.813709,
+      "core_delta_rel_frob": 20.495906,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "12d30571ab1ff40d0366667b6a060e9572b63efac8fb1dca5ba0ff714145ca88",
+      "device": "cuda",
+      "elapsed_seconds": 125.563,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 2.526201569708064e-06,
+        "analytic": 4.2177282011834905e-05,
+        "epsilon": 0.01,
+        "finite_difference": 4.470348358154297e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_translated_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.28974616527557373,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.31788650544156866
+        },
+        "test": {
+          "A_sampled": 0.29491835832595825,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.3231152067749103
+        },
+        "train": {
+          "A_sampled": 0.2918527126312256,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3201023320602871
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.94,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 7827951616,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.463044,
+        0.460885,
+        0.404279,
+        0.297079
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "raw_qwen06",
+        "n_keys": 1,
+        "provider_mode": "raw_qwen06",
+        "published_exact_hits": 0,
+        "translated_hits": 1
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 22.989515,
+      "core_delta_rel_frob": 14.359575,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "172ef01fc879ea15b2e39c6aa913b4857929f279f3d4e8ad540adb4821046eba",
+      "device": "cuda",
+      "elapsed_seconds": 128.094,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 3.469031071290374e-06,
+        "analytic": 0.00010977979400195181,
+        "epsilon": 0.01,
+        "finite_difference": 0.00011324882507324219
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_raw_qwen06_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.2833814024925232,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3115217426585181
+        },
+        "test": {
+          "A_sampled": 0.2863119840621948,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.31450883251114686
+        },
+        "train": {
+          "A_sampled": 0.2846126854419708,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.31286230487103234
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.03,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 7798185984,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.461445,
+        0.458573,
+        0.403554,
+        0.287299
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "metadata": "name: core.weight, shape: (256, 256)",
+        "mode": "fit_mean_lape_control",
+        "provenance": "PR #326 bridge.npz unit-normalized fit mean",
+        "sha256": "877d38e464a9a64bceab34296b7690fac56a5d49cf16370a83e4bf0ffb470392"
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 28.513193,
+      "core_delta_rel_frob": 17.809743,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "f2721206f7eeb46e08c47d2ed1523c50f93ae986c07efe9e6692033abaa9a27e",
+      "device": "cuda",
+      "elapsed_seconds": 119.422,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 1.283307938138023e-06,
+        "analytic": 7.65738877817057e-06,
+        "epsilon": 0.01,
+        "finite_difference": 8.940696716308594e-06
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_mean_lape_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.2877812385559082,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.31592157872190313
+        },
+        "test": {
+          "A_sampled": 0.29143819212913513,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.31963504057808717
+        },
+        "train": {
+          "A_sampled": 0.2900466024875641,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3182962219166256
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.5,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13049.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 6023036928,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.462889,
+        0.460184,
+        0.404308,
+        0.294301
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "wrong_metadata",
+        "n_keys": 1,
+        "provider_mode": "wrong_metadata",
+        "published_exact_hits": 0,
+        "translated_hits": 0,
+        "wrong_store_indices": [
+          827191
+        ]
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 30.693777,
+      "core_delta_rel_frob": 19.171766,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "7f250128ab2e3a26a62558eef83db517749568a8e510770f72ab9eba7f480ea0",
+      "device": "cuda",
+      "elapsed_seconds": 208.438,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 2.0868537831120193e-07,
+        "analytic": 3.257386924815364e-05,
+        "epsilon": 0.01,
+        "finite_difference": 3.2782554626464844e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639798272,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_wrong_metadata_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.2852107286453247,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.31335106881131963
+        },
+        "test": {
+          "A_sampled": 0.2886025011539459,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.31679934960289796
+        },
+        "train": {
+          "A_sampled": 0.2872399091720581,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3154895286011196
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.69,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13953.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 6283730944,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.467146,
+        0.464015,
+        0.39793,
+        0.289664
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 8192,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "metadata": "name: core.weight, shape: (256, 256)",
+        "mode": "native_qwen3_embedding_8b_npu",
+        "provenance": "lape_provenance_v1.json (Qwen/Qwen3-Embedding-8B XDNA2 NPU Q4_1, cal cos 0.9495-0.9674)",
+        "sha256": "f607c3562ed0bfe6bc65db8c3201a788cfcd05b34171a4fd5794d3d537bd2606"
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 37.151749,
+      "core_delta_rel_frob": 23.205506,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "704672604c4da1529619891a4cc73bf28b8cb1462d8872075d62acd070d47037",
+      "device": "cuda",
+      "elapsed_seconds": 188.266,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 1.934844476636499e-06,
+        "analytic": 2.4887245672289282e-05,
+        "epsilon": 0.01,
+        "finite_difference": 2.682209014892578e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639912960,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 16,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_native_r16_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.24764001369476318,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.2757803538607581
+        },
+        "test": {
+          "A_sampled": 0.25035935640335083,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.27855620485230287
+        },
+        "train": {
+          "A_sampled": 0.24932950735092163,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.27757912677998314
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 71.78,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 13953.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 6030356480,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.454375,
+        0.441813,
+        0.360359,
+        0.262172
+      ],
+      "trainable_parameters": 8963,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 8192,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "translated",
+        "n_keys": 1,
+        "provider_mode": "translated",
+        "published_exact_hits": 0,
+        "translated_hits": 1
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 39.714401,
+      "core_delta_rel_frob": 24.806175,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "aeaf3f1377c566153cc1886d7795757e16224f2f082e6d3680f6b51230b2c7d6",
+      "device": "cuda",
+      "elapsed_seconds": 146.765,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 1.73297303263098e-06,
+        "analytic": 3.7495759897865355e-05,
+        "epsilon": 0.01,
+        "finite_difference": 3.5762786865234375e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": true,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 2639912960,
+      "max_cuda_reserved_bytes": 2657091584,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 16,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta1b_translated_r16_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.2482086718082428,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.2763490119742377
+        },
+        "test": {
+          "A_sampled": 0.24873299896717072,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.27692984741612275
+        },
+        "train": {
+          "A_sampled": 0.2483472228050232,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.2765968422340847
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 71.22,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 11793.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 7565852672,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "eca08023e79ac0c1a592e7799945e39c7b0120af44ae1ec34101fafbbe28586c",
+      "theta_model_label": "theta-1B",
+      "theta_total_parameters": 942475904,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.455257,
+        0.440539,
+        0.355174,
+        0.261986
+      ],
+      "trainable_parameters": 8963,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "metadata": "name: core.weight, shape: (256, 256)",
+        "mode": "native_qwen3_embedding_8b_npu",
+        "provenance": "lape_provenance_v1.json (Qwen/Qwen3-Embedding-8B XDNA2 NPU Q4_1, cal cos 0.9495-0.9674)",
+        "sha256": "f607c3562ed0bfe6bc65db8c3201a788cfcd05b34171a4fd5794d3d537bd2606"
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 7.437593,
+      "core_delta_rel_frob": 4.645625,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "e5082544a4beabd2183907ab56b6ca6ee960cad3f978880d655af32b42a6e79f",
+      "device": "cuda",
+      "elapsed_seconds": 39.875,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 3.7916038309049327e-06,
+        "analytic": -5.149092885403661e-06,
+        "epsilon": 0.01,
+        "finite_difference": -8.940696716308594e-06
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": false,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 773279744,
+      "max_cuda_reserved_bytes": 786432000,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta200m_native_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.3541991114616394,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.38233945162763433
+        },
+        "test": {
+          "A_sampled": 0.3573850095272064,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.38558185797615846
+        },
+        "train": {
+          "A_sampled": 0.3569154441356659,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.3851650635647274
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.84,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 10011.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 3053350912,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "9f638a8a3b106569af12330c0d5ae71d2b91a404b00355d7138804b4f40a5ae4",
+      "theta_model_label": "theta-200M",
+      "theta_total_parameters": 216198784,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.469139,
+        0.478333,
+        0.458658,
+        0.358842
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "translated",
+        "n_keys": 1,
+        "provider_mode": "translated",
+        "published_exact_hits": 0,
+        "translated_hits": 1
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 6.943551,
+      "core_delta_rel_frob": 4.33704,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "cfeba94107d7c02fc90ab89e38718bb9ee3b20c9d5b6a3df00ee400788feb73b",
+      "device": "cuda",
+      "elapsed_seconds": 38.86,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 2.1716300580010284e-06,
+        "analytic": -6.769066658307565e-06,
+        "epsilon": 0.01,
+        "finite_difference": -8.940696716308594e-06
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": false,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 773279744,
+      "max_cuda_reserved_bytes": 786432000,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta200m_translated_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.35484904050827026,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3829893806742652
+        },
+        "test": {
+          "A_sampled": 0.35742896795272827,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.3856258164016803
+        },
+        "train": {
+          "A_sampled": 0.35795024037361145,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.38619985980267296
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 74.0,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 10011.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 5737353216,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "9f638a8a3b106569af12330c0d5ae71d2b91a404b00355d7138804b4f40a5ae4",
+      "theta_model_label": "theta-200M",
+      "theta_total_parameters": 216198784,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.469135,
+        0.478307,
+        0.458207,
+        0.363842
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    },
+    {
+      "adaptation_parameters": 4096,
+      "anchor_bit_identical_int32": true,
+      "anchor_max_abs": 0.0,
+      "arm": "theta",
+      "batch": 512,
+      "bpd_commit": "d5e4f666eda5a9f0ed7466fda692009ba0cf6f50",
+      "cache_sha256": "3e1f5f7f8dc6049d04ceacca5607cc9e0fe1591dc77fc3dafb79ba1761134850",
+      "codebook_sha256": "8e717aa13472f1c4b9b484b533ba79f9bcf30b0753b33a67e3c34005bf09d3f4",
+      "condition": {
+        "bridge_sha256": "455535911cadef6f62bda3e8eba0ddd27b9bb7ffa26e7812c8534d8ddf466a67",
+        "mode": "wrong_metadata",
+        "n_keys": 1,
+        "provider_mode": "wrong_metadata",
+        "published_exact_hits": 0,
+        "translated_hits": 0,
+        "wrong_store_indices": [
+          827191
+        ]
+      },
+      "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+      "core_delta_frob": 15.876732,
+      "core_delta_rel_frob": 9.916831,
+      "cq04_authorization": "HEADROOM_BLOCKED",
+      "cuda_device_name": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "dataset_tag": "b8_adaptive_prefix",
+      "decoder_sha256": "3568f65355c33ac4f77e4853cde9871f84d787591ab9ed4c2f3890d2bde1e10c",
+      "device": "cuda",
+      "elapsed_seconds": 54.422,
+      "embedding_dim": 1024,
+      "feature_kind": "qwen3_embedding_0.6b",
+      "finite_difference": {
+        "absolute_error": 4.330249339545844e-06,
+        "analytic": -7.590679615532281e-06,
+        "epsilon": 0.01,
+        "finite_difference": -1.1920928955078125e-05
+      },
+      "frozen_layers_unchanged": {
+        "base_core": true,
+        "projection": true,
+        "theta_model": true
+      },
+      "grad_checkpoint": false,
+      "head_parameters": 771,
+      "latent_numel": 32768,
+      "max_cuda_allocated_bytes": 773279744,
+      "max_cuda_reserved_bytes": 786432000,
+      "process_nvidia_smi_vram_mib": null,
+      "rank": 8,
+      "receipt_sha256": "97cf9625b0b377557673e7f2273247f26fdeaca4c336ac0e5f2f2df5c4c74890",
+      "run_label": "theta200m_wrong_metadata_r8_s202",
+      "schema": "cq08-theta01-worker-v1",
+      "scope": "registered step/batch budget",
+      "scores": {
+        "dev": {
+          "A_sampled": 0.3302132785320282,
+          "D": 0.028140340165994926,
+          "rows": 2048,
+          "total_estimate": 0.3583536186980231
+        },
+        "test": {
+          "A_sampled": 0.3312653601169586,
+          "D": 0.02819684844895204,
+          "rows": 2048,
+          "total_estimate": 0.35946220856591066
+        },
+        "train": {
+          "A_sampled": 0.3304023742675781,
+          "D": 0.028249619429061512,
+          "rows": 8192,
+          "total_estimate": 0.35865199369663964
+        }
+      },
+      "seed": 202,
+      "steps": 512,
+      "telemetry_summary": {
+        "cool_target_c": 71.0,
+        "cooldown_events": 0,
+        "hard_temp_c": 84.5,
+        "max_temp_c": 73.38,
+        "max_vram_mib_cap": 15744.0,
+        "max_vram_used_mib": 10011.0,
+        "n_samples": 18,
+        "peak_rss_bytes": 3358531584,
+        "soft_temp_c": 76.0
+      },
+      "theta_executed": true,
+      "theta_manifest_sha256": "9f638a8a3b106569af12330c0d5ae71d2b91a404b00355d7138804b4f40a5ae4",
+      "theta_model_label": "theta-200M",
+      "theta_total_parameters": 216198784,
+      "token_padding_fraction": 0.0,
+      "torch": "2.11.0+cu128",
+      "train_batch_loss_milestones": [
+        0.534913,
+        0.469115,
+        0.478228,
+        0.457886,
+        0.332048
+      ],
+      "trainable_parameters": 4867,
+      "valid_tokens": 256,
+      "vramorama_lease_id": "4cafdb3a",
+      "weight_target_shape": [
+        256,
+        256
+      ]
+    }
+  ],
+  "schema": "cq08-theta01-phase-c-suite-v1",
+  "seeds": [
+    101,
+    202
+  ],
+  "suite": "primary_b8_adaptive_qwen06",
+  "suite_wall_seconds": 3717.83
+}
