@@ -129,3 +129,30 @@ jobs:
             echo 'Inspect proof file for unproved assumptions or unsafe declarations.'
             exit 1
           fi
+
+  cq06:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: experiments/bb_cq06
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m unittest test_frontier -v
+      - name: Compute or replay exact frontier
+        run: |
+          if test -f results/frontier_v1.json; then
+            python frontier.py --check results/frontier_v1.json
+          else
+            python frontier.py --output /tmp/cq06-frontier-v1.json
+            python -c 'import json; print("CQ06_RECEIPT="+json.dumps(json.load(open("/tmp/cq06-frontier-v1.json")),separators=(",",":")))'
+          fi
+      - uses: actions/upload-artifact@v4
+        if: ${{ hashFiles('experiments/bb_cq06/results/frontier_v1.json') == '' }}
+        with:
+          name: cq06-frontier-v1
+          path: /tmp/cq06-frontier-v1.json
+          if-no-files-found: error
