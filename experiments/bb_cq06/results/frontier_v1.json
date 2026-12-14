@@ -1,0 +1,1965 @@
+{
+  "cases": [
+    {
+      "archive_local_count_bits": 2,
+      "archive_message_bits": 1,
+      "count_only_regret": {
+        "decimal": "0.044062334071525",
+        "fraction_sha256": "a3bcc210288b9aab5badcd076461b5e26e16376dee945dc97d5f1b6d4060f4e7"
+      },
+      "early_initial_count_bits": 1,
+      "full_brier": {
+        "decimal": "0.427215385153208",
+        "fraction_sha256": "61319fbe8a7af005560e773c64e45f8fd4c31e8729eb5c788d3a91407ef95a83"
+      },
+      "j": 1,
+      "minimizing_pair_categories": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "minimum_pair_cost": {
+        "decimal": "0.022031167035762",
+        "fraction_sha256": "add613a599fe5357ccb57395e29ff8f66186f95d805c4bdb5f278ea76617450c"
+      },
+      "n": 2,
+      "pair_orbits": 4,
+      "rows": [
+        {
+          "best_structured": {
+            "detail": [
+              0,
+              20261214
+            ],
+            "family": "fixed_hash",
+            "labels": 1,
+            "risk": {
+              "decimal": "0.088124668143050",
+              "fraction_sha256": "c0370e1ffd84ca65dd2220d57b4515bfa9bf8fb2e10f194d066962c8a7eb2fdd"
+            }
+          },
+          "bits": 0,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                0,
+                20261214
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.088124668143050",
+                "fraction_sha256": "c0370e1ffd84ca65dd2220d57b4515bfa9bf8fb2e10f194d066962c8a7eb2fdd"
+              }
+            },
+            "prefix": {
+              "detail": [
+                0
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.088124668143050",
+                "fraction_sha256": "c0370e1ffd84ca65dd2220d57b4515bfa9bf8fb2e10f194d066962c8a7eb2fdd"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                1
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.088124668143050",
+                "fraction_sha256": "c0370e1ffd84ca65dd2220d57b4515bfa9bf8fb2e10f194d066962c8a7eb2fdd"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.088124668143050",
+            "fraction_sha256": "c0370e1ffd84ca65dd2220d57b4515bfa9bf8fb2e10f194d066962c8a7eb2fdd"
+          },
+          "optimal_partition_hex": [
+            "f"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.088124668143050",
+            "fraction_sha256": "c0370e1ffd84ca65dd2220d57b4515bfa9bf8fb2e10f194d066962c8a7eb2fdd"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1
+            ],
+            "family": "prefix",
+            "labels": 2,
+            "risk": {
+              "decimal": "0.044062334071525",
+              "fraction_sha256": "a3bcc210288b9aab5badcd076461b5e26e16376dee945dc97d5f1b6d4060f4e7"
+            }
+          },
+          "bits": 1,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                1,
+                20261214
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.060392884436364",
+                "fraction_sha256": "43995e4c1b1b26e9ba0d209c04894b956b81ba8cbb57e1356e8028f210fff6ae"
+              }
+            },
+            "prefix": {
+              "detail": [
+                1
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.044062334071525",
+                "fraction_sha256": "a3bcc210288b9aab5badcd076461b5e26e16376dee945dc97d5f1b6d4060f4e7"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                2
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.065995231497450",
+                "fraction_sha256": "d31678fbea4818fcee8aff7b6a7b7c3f36b01d09f773f81f806128b92626a2b4"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.044062334071525",
+            "fraction_sha256": "a3bcc210288b9aab5badcd076461b5e26e16376dee945dc97d5f1b6d4060f4e7"
+          },
+          "optimal_partition_hex": [
+            "3",
+            "c"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.044062334071525",
+            "fraction_sha256": "a3bcc210288b9aab5badcd076461b5e26e16376dee945dc97d5f1b6d4060f4e7"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1,
+              1
+            ],
+            "family": "block_counts",
+            "labels": 4,
+            "risk": {
+              "decimal": "0.000000000000000",
+              "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+            }
+          },
+          "bits": 2,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "fixed_hash": {
+              "detail": [
+                2,
+                20261214
+              ],
+              "labels": 3,
+              "risk": {
+                "decimal": "0.022031167035762",
+                "fraction_sha256": "add613a599fe5357ccb57395e29ff8f66186f95d805c4bdb5f278ea76617450c"
+              }
+            },
+            "prefix": {
+              "detail": [
+                2
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                3
+              ],
+              "labels": 3,
+              "risk": {
+                "decimal": "0.044062334071525",
+                "fraction_sha256": "a3bcc210288b9aab5badcd076461b5e26e16376dee945dc97d5f1b6d4060f4e7"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          },
+          "optimal_partition_hex": [
+            "1",
+            "2",
+            "4",
+            "8"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          }
+        }
+      ],
+      "structured_candidates": 11
+    },
+    {
+      "archive_local_count_bits": 2,
+      "archive_message_bits": 1,
+      "count_only_regret": {
+        "decimal": "0.050859301346566",
+        "fraction_sha256": "d1948f3c97cf51bea31241abb5f10d0353f1383f31eaaff6162839c28cf1ed5a"
+      },
+      "early_initial_count_bits": 2,
+      "full_brier": {
+        "decimal": "0.364651000066172",
+        "fraction_sha256": "1c2b2992a506274c639552c7fb8804d0d47a75038e1e0375e6deff4698c1dc8c"
+      },
+      "j": 1,
+      "minimizing_pair_categories": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "minimum_pair_cost": {
+        "decimal": "0.007288472588840",
+        "fraction_sha256": "eaa6649ead21e5674eb28112390b61381c101477ab2a0459fd65b662156640a3"
+      },
+      "n": 3,
+      "pair_orbits": 9,
+      "rows": [
+        {
+          "best_structured": {
+            "detail": [
+              0,
+              20261214
+            ],
+            "family": "fixed_hash",
+            "labels": 1,
+            "risk": {
+              "decimal": "0.150689053230086",
+              "fraction_sha256": "36a03cfa2e590173255428e425e5ac70bb37e96944b1dc255b022111ccf40539"
+            }
+          },
+          "bits": 0,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                0,
+                20261214
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.150689053230086",
+                "fraction_sha256": "36a03cfa2e590173255428e425e5ac70bb37e96944b1dc255b022111ccf40539"
+              }
+            },
+            "prefix": {
+              "detail": [
+                0
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.150689053230086",
+                "fraction_sha256": "36a03cfa2e590173255428e425e5ac70bb37e96944b1dc255b022111ccf40539"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                1
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.150689053230086",
+                "fraction_sha256": "36a03cfa2e590173255428e425e5ac70bb37e96944b1dc255b022111ccf40539"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.150689053230086",
+            "fraction_sha256": "36a03cfa2e590173255428e425e5ac70bb37e96944b1dc255b022111ccf40539"
+          },
+          "optimal_partition_hex": [
+            "ff"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.150689053230086",
+            "fraction_sha256": "36a03cfa2e590173255428e425e5ac70bb37e96944b1dc255b022111ccf40539"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              2
+            ],
+            "family": "quantized_count",
+            "labels": 2,
+            "risk": {
+              "decimal": "0.062564385087036",
+              "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+            }
+          },
+          "bits": 1,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                1,
+                20261214
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.115728639457655",
+                "fraction_sha256": "4cd11d4c1e2c451f077503c2f084d01da95fd78477f43b22d0b9951f0b189a1b"
+              }
+            },
+            "prefix": {
+              "detail": [
+                1
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.091939274468053",
+                "fraction_sha256": "ee21bb9267223962bac625cb12dafb7af259000c40c77cec5d6c667cc4661cb7"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                2
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.062564385087036",
+                "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.062564385087036",
+            "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+          },
+          "optimal_partition_hex": [
+            "17",
+            "e8"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.062564385087036",
+            "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              2
+            ],
+            "family": "prefix",
+            "labels": 4,
+            "risk": {
+              "decimal": "0.041709590058024",
+              "fraction_sha256": "53feaeb93ea6b0865cb672e893a32cea557b325769d3331e982587d00b6bb941"
+            }
+          },
+          "bits": 2,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                3
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.050859301346566",
+                "fraction_sha256": "d1948f3c97cf51bea31241abb5f10d0353f1383f31eaaff6162839c28cf1ed5a"
+              }
+            },
+            "fixed_hash": {
+              "detail": [
+                3,
+                20261214
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.074217579532618",
+                "fraction_sha256": "e492a020c6b8001d6358963812754e2c41290b93ac8636bd23438ab89ee2efcd"
+              }
+            },
+            "prefix": {
+              "detail": [
+                2
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.041709590058024",
+                "fraction_sha256": "53feaeb93ea6b0865cb672e893a32cea557b325769d3331e982587d00b6bb941"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                4
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.050859301346566",
+                "fraction_sha256": "d1948f3c97cf51bea31241abb5f10d0353f1383f31eaaff6162839c28cf1ed5a"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.035431740206692",
+            "fraction_sha256": "45c47bee2eda6f4e2d5b76fc00b4cdfc87b7433ae5815d54775c530fa0cbd50c"
+          },
+          "optimal_partition_hex": [
+            "17",
+            "8",
+            "20",
+            "c0"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.035431740206692",
+            "fraction_sha256": "45c47bee2eda6f4e2d5b76fc00b4cdfc87b7433ae5815d54775c530fa0cbd50c"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1,
+              1,
+              1
+            ],
+            "family": "block_counts",
+            "labels": 8,
+            "risk": {
+              "decimal": "0.000000000000000",
+              "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+            }
+          },
+          "bits": 3,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                1
+              ],
+              "labels": 8,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "fixed_hash": {
+              "detail": [
+                3,
+                20261214
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.074217579532618",
+                "fraction_sha256": "e492a020c6b8001d6358963812754e2c41290b93ac8636bd23438ab89ee2efcd"
+              }
+            },
+            "prefix": {
+              "detail": [
+                3
+              ],
+              "labels": 8,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                4
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.050859301346566",
+                "fraction_sha256": "d1948f3c97cf51bea31241abb5f10d0353f1383f31eaaff6162839c28cf1ed5a"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          },
+          "optimal_partition_hex": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "10",
+            "20",
+            "40",
+            "80"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          }
+        }
+      ],
+      "structured_candidates": 15
+    },
+    {
+      "archive_local_count_bits": 2,
+      "archive_message_bits": 2,
+      "count_only_regret": {
+        "decimal": "0.043415169411644",
+        "fraction_sha256": "9e7058d90695700c4f547db16db7635a111a2b9e200de615bec1a6c8b85c5f82"
+      },
+      "early_initial_count_bits": 1,
+      "full_brier": {
+        "decimal": "0.364651000066172",
+        "fraction_sha256": "1c2b2992a506274c639552c7fb8804d0d47a75038e1e0375e6deff4698c1dc8c"
+      },
+      "j": 2,
+      "minimizing_pair_categories": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "minimum_pair_cost": {
+        "decimal": "0.005213698757253",
+        "fraction_sha256": "54528f323f67fd0d707fe385b6316fb50cd248dced6e3d9c77ef2a40e03c5018"
+      },
+      "n": 3,
+      "pair_orbits": 9,
+      "rows": [
+        {
+          "best_structured": {
+            "detail": [
+              0,
+              20261214
+            ],
+            "family": "fixed_hash",
+            "labels": 1,
+            "risk": {
+              "decimal": "0.062564385087036",
+              "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+            }
+          },
+          "bits": 0,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                0,
+                20261214
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.062564385087036",
+                "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+              }
+            },
+            "prefix": {
+              "detail": [
+                0
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.062564385087036",
+                "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                1
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.062564385087036",
+                "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.062564385087036",
+            "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+          },
+          "optimal_partition_hex": [
+            "ff"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.062564385087036",
+            "fraction_sha256": "cb02d43e348f36cba1177a6b56baf07114acb2ea1bfe3c28a3b16d389ad32339"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1
+            ],
+            "family": "prefix",
+            "labels": 2,
+            "risk": {
+              "decimal": "0.041709590058024",
+              "fraction_sha256": "53feaeb93ea6b0865cb672e893a32cea557b325769d3331e982587d00b6bb941"
+            }
+          },
+          "bits": 1,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                1,
+                20261214
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.058898182428399",
+                "fraction_sha256": "24f61581a9b4a7e56134dfb41d8c5eae824ae933dd5e8904f66f50fad7d996da"
+              }
+            },
+            "prefix": {
+              "detail": [
+                1
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.041709590058024",
+                "fraction_sha256": "53feaeb93ea6b0865cb672e893a32cea557b325769d3331e982587d00b6bb941"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                2
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.051565777111124",
+                "fraction_sha256": "03370ac632c60f0f2a281ea3f5ed61e41c449128daa488cee9430f257d5cac02"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.041709590058024",
+            "fraction_sha256": "53feaeb93ea6b0865cb672e893a32cea557b325769d3331e982587d00b6bb941"
+          },
+          "optimal_partition_hex": [
+            "f",
+            "f0"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.041709590058024",
+            "fraction_sha256": "53feaeb93ea6b0865cb672e893a32cea557b325769d3331e982587d00b6bb941"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              2
+            ],
+            "family": "prefix",
+            "labels": 4,
+            "risk": {
+              "decimal": "0.020854795029012",
+              "fraction_sha256": "d434e0f0f87989e9f72719fc4db4fc88706e67bf496ec811c92c4ff90ec126ca"
+            }
+          },
+          "bits": 2,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                3
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.043415169411644",
+                "fraction_sha256": "9e7058d90695700c4f547db16db7635a111a2b9e200de615bec1a6c8b85c5f82"
+              }
+            },
+            "fixed_hash": {
+              "detail": [
+                3,
+                20261214
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.045030480752369",
+                "fraction_sha256": "aac4f6fe62c6fc42ab3681fec228b0886bee709b148bd106265df6e48d8e45bf"
+              }
+            },
+            "prefix": {
+              "detail": [
+                2
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.020854795029012",
+                "fraction_sha256": "d434e0f0f87989e9f72719fc4db4fc88706e67bf496ec811c92c4ff90ec126ca"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                4
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.043415169411644",
+                "fraction_sha256": "9e7058d90695700c4f547db16db7635a111a2b9e200de615bec1a6c8b85c5f82"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.020854795029012",
+            "fraction_sha256": "d434e0f0f87989e9f72719fc4db4fc88706e67bf496ec811c92c4ff90ec126ca"
+          },
+          "optimal_partition_hex": [
+            "3",
+            "c",
+            "30",
+            "c0"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.020854795029012",
+            "fraction_sha256": "d434e0f0f87989e9f72719fc4db4fc88706e67bf496ec811c92c4ff90ec126ca"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1,
+              1,
+              1
+            ],
+            "family": "block_counts",
+            "labels": 8,
+            "risk": {
+              "decimal": "0.000000000000000",
+              "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+            }
+          },
+          "bits": 3,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                1
+              ],
+              "labels": 8,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "fixed_hash": {
+              "detail": [
+                3,
+                20261214
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.045030480752369",
+                "fraction_sha256": "aac4f6fe62c6fc42ab3681fec228b0886bee709b148bd106265df6e48d8e45bf"
+              }
+            },
+            "prefix": {
+              "detail": [
+                3
+              ],
+              "labels": 8,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                4
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.043415169411644",
+                "fraction_sha256": "9e7058d90695700c4f547db16db7635a111a2b9e200de615bec1a6c8b85c5f82"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          },
+          "optimal_partition_hex": [
+            "1",
+            "2",
+            "4",
+            "8",
+            "10",
+            "20",
+            "40",
+            "80"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          }
+        }
+      ],
+      "structured_candidates": 15
+    },
+    {
+      "archive_local_count_bits": 3,
+      "archive_message_bits": 2,
+      "count_only_regret": {
+        "decimal": "0.061449767112234",
+        "fraction_sha256": "8345a8946b8fd367f246efbe08c93552f85b405c17cbd60d14d7a95bd81f4731"
+      },
+      "early_initial_count_bits": 2,
+      "full_brier": {
+        "decimal": "0.313072935623472",
+        "fraction_sha256": "f34853f2fe088e74e7b15f0efe680a10b9f268659f14c97e595e13879c3a45ab"
+      },
+      "j": 2,
+      "minimizing_pair_categories": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "minimum_pair_cost": {
+        "decimal": "0.002277033394399",
+        "fraction_sha256": "76018448f0f3b35e0366857f32aeacc96c211326ea67a30ec55c339b8d4aad5d"
+      },
+      "n": 4,
+      "pair_orbits": 17,
+      "rows": [
+        {
+          "best_structured": {
+            "detail": [
+              0,
+              20261214
+            ],
+            "family": "fixed_hash",
+            "labels": 1,
+            "risk": {
+              "decimal": "0.114142449529736",
+              "fraction_sha256": "3187db816bcbcdd9ca64a2534a4a6355e4baaf89d65171d595e3d219e48c868d"
+            }
+          },
+          "bits": 0,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                0,
+                20261214
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.114142449529736",
+                "fraction_sha256": "3187db816bcbcdd9ca64a2534a4a6355e4baaf89d65171d595e3d219e48c868d"
+              }
+            },
+            "prefix": {
+              "detail": [
+                0
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.114142449529736",
+                "fraction_sha256": "3187db816bcbcdd9ca64a2534a4a6355e4baaf89d65171d595e3d219e48c868d"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                1
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.114142449529736",
+                "fraction_sha256": "3187db816bcbcdd9ca64a2534a4a6355e4baaf89d65171d595e3d219e48c868d"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.114142449529736",
+            "fraction_sha256": "3187db816bcbcdd9ca64a2534a4a6355e4baaf89d65171d595e3d219e48c868d"
+          },
+          "optimal_partition_hex": null,
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.114142449529736",
+            "fraction_sha256": "3187db816bcbcdd9ca64a2534a4a6355e4baaf89d65171d595e3d219e48c868d"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              2
+            ],
+            "family": "quantized_count",
+            "labels": 2,
+            "risk": {
+              "decimal": "0.082428286423638",
+              "fraction_sha256": "4bc60376a963c0a9b8d5ee6d71569e4bd7ac715f87046a9ca69df827286f21a7"
+            }
+          },
+          "bits": 1,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                1,
+                20261214
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.107990406748812",
+                "fraction_sha256": "db451e87d74eb442f43fb48b1c74a0ced6b966eec405a51486db8d1bc02ac12b"
+              }
+            },
+            "prefix": {
+              "detail": [
+                1
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.082860256986217",
+                "fraction_sha256": "2e6c7207a69fa92be60e4a3e55c647c6ae385ff2dcd506297330370c64f32916"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                2
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.082428286423638",
+                "fraction_sha256": "4bc60376a963c0a9b8d5ee6d71569e4bd7ac715f87046a9ca69df827286f21a7"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.076322491450713",
+            "fraction_sha256": "ad2502d00759f68faeeafd2c5799eb156ecf3790c353a9bac2333105717a5cea"
+          },
+          "optimal_partition_hex": [
+            "117",
+            "fee8"
+          ],
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.076322491450713",
+            "fraction_sha256": "ad2502d00759f68faeeafd2c5799eb156ecf3790c353a9bac2333105717a5cea"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              2
+            ],
+            "family": "prefix",
+            "labels": 4,
+            "risk": {
+              "decimal": "0.053409117883422",
+              "fraction_sha256": "6451dcc1ccbf12566cab65c6bb5e3d771ede2d555596ecc512686454772f7189"
+            }
+          },
+          "bits": 2,
+          "family_best": {
+            "fixed_hash": {
+              "detail": [
+                2,
+                20261214
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.090975841829459",
+                "fraction_sha256": "b0832d41caff77884d510b4d973012c2ee9e1955a783c9fc81175178e881e34d"
+              }
+            },
+            "prefix": {
+              "detail": [
+                2
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.053409117883422",
+                "fraction_sha256": "6451dcc1ccbf12566cab65c6bb5e3d771ede2d555596ecc512686454772f7189"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                4
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.062984119057826",
+                "fraction_sha256": "c26843a920d1c5eb40f2fb3d74e8704a93b8d894fdbe6a0d5db19e6e98f87206"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.013662200366397",
+            "fraction_sha256": "50155639d62c883da961add682add42813285f0e53b13f6a79625ff7eb0f3938"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.053409117883422",
+            "fraction_sha256": "6451dcc1ccbf12566cab65c6bb5e3d771ede2d555596ecc512686454772f7189"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              3
+            ],
+            "family": "prefix",
+            "labels": 8,
+            "risk": {
+              "decimal": "0.025789032221350",
+              "fraction_sha256": "01a6b0ae2f34b208204757a9d8b50d0d3fbfe67a1da7e6535c2c5bcced4832b0"
+            }
+          },
+          "bits": 3,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                3
+              ],
+              "labels": 8,
+              "risk": {
+                "decimal": "0.038256994402063",
+                "fraction_sha256": "ae329c7b872c7d0573a4b43a20fcf5228777224ccab17026bd7e3de56fcaa66d"
+              }
+            },
+            "fixed_hash": {
+              "detail": [
+                3,
+                20261214
+              ],
+              "labels": 6,
+              "risk": {
+                "decimal": "0.065709288805899",
+                "fraction_sha256": "7cf7f463b9daca5cc8f3337455ad4efc189a00b1a1eac3c43a5a78366060b1b3"
+              }
+            },
+            "prefix": {
+              "detail": [
+                3
+              ],
+              "labels": 8,
+              "risk": {
+                "decimal": "0.025789032221350",
+                "fraction_sha256": "01a6b0ae2f34b208204757a9d8b50d0d3fbfe67a1da7e6535c2c5bcced4832b0"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                5
+              ],
+              "labels": 5,
+              "risk": {
+                "decimal": "0.061449767112234",
+                "fraction_sha256": "8345a8946b8fd367f246efbe08c93552f85b405c17cbd60d14d7a95bd81f4731"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.009108133577598",
+            "fraction_sha256": "91abd8289dd64fe671d556e1b45d2215142d7855cc7fe0efe35bec57a9cde6ca"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.025789032221350",
+            "fraction_sha256": "01a6b0ae2f34b208204757a9d8b50d0d3fbfe67a1da7e6535c2c5bcced4832b0"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "family": "block_counts",
+            "labels": 16,
+            "risk": {
+              "decimal": "0.000000000000000",
+              "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+            }
+          },
+          "bits": 4,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "labels": 16,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "fixed_hash": {
+              "detail": [
+                4,
+                20261214
+              ],
+              "labels": 9,
+              "risk": {
+                "decimal": "0.041049969488823",
+                "fraction_sha256": "df8f14851768232489cfde3f7ee934d355f202de0c71a9192aa2e0b27bcd890c"
+              }
+            },
+            "prefix": {
+              "detail": [
+                4
+              ],
+              "labels": 16,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                5
+              ],
+              "labels": 5,
+              "risk": {
+                "decimal": "0.061449767112234",
+                "fraction_sha256": "8345a8946b8fd367f246efbe08c93552f85b405c17cbd60d14d7a95bd81f4731"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          },
+          "optimal_partition_hex": null,
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          }
+        }
+      ],
+      "structured_candidates": 20
+    },
+    {
+      "archive_local_count_bits": 4,
+      "archive_message_bits": 3,
+      "count_only_regret": {
+        "decimal": "0.064462690844785",
+        "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+      },
+      "early_initial_count_bits": 3,
+      "full_brier": {
+        "decimal": "0.106036369270665",
+        "fraction_sha256": "a3a45f3d4819b9e04f50df6af27189f72f67c79974d43c9193be29732e194a88"
+      },
+      "j": 6,
+      "minimizing_pair_categories": [
+        7,
+        0,
+        1,
+        4
+      ],
+      "minimum_pair_cost": {
+        "decimal": "0.000001804722860",
+        "fraction_sha256": "bbee3c90e267e8b201c3880d0954a35d049a10a15d452504147b4a829f3fd0b6"
+      },
+      "n": 12,
+      "pair_orbits": 239,
+      "rows": [
+        {
+          "best_structured": {
+            "detail": [
+              0
+            ],
+            "family": "prefix",
+            "labels": 1,
+            "risk": {
+              "decimal": "0.128937177157161",
+              "fraction_sha256": "ef425bacd4489d55e03f26a38055d4126b3d9f80f3fb2c1c186310295ec49771"
+            }
+          },
+          "bits": 0,
+          "family_best": {
+            "prefix": {
+              "detail": [
+                0
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.128937177157161",
+                "fraction_sha256": "ef425bacd4489d55e03f26a38055d4126b3d9f80f3fb2c1c186310295ec49771"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                1
+              ],
+              "labels": 1,
+              "risk": {
+                "decimal": "0.128937177157161",
+                "fraction_sha256": "ef425bacd4489d55e03f26a38055d4126b3d9f80f3fb2c1c186310295ec49771"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.128937177157161",
+            "fraction_sha256": "ef425bacd4489d55e03f26a38055d4126b3d9f80f3fb2c1c186310295ec49771"
+          },
+          "optimal_partition_hex": null,
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.128937177157161",
+            "fraction_sha256": "ef425bacd4489d55e03f26a38055d4126b3d9f80f3fb2c1c186310295ec49771"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              2
+            ],
+            "family": "quantized_count",
+            "labels": 2,
+            "risk": {
+              "decimal": "0.086742944183047",
+              "fraction_sha256": "99c3b2fb77f18593af3684ceee70922f6d5b439e7879d27f0d0a8f49b73ff2b1"
+            }
+          },
+          "bits": 1,
+          "family_best": {
+            "prefix": {
+              "detail": [
+                1
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.113426879848361",
+                "fraction_sha256": "39ffca1fae55b6eb7bfb322502b34ae338505aa76c1dcf296f90539ac18a68c9"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                2
+              ],
+              "labels": 2,
+              "risk": {
+                "decimal": "0.086742944183047",
+                "fraction_sha256": "99c3b2fb77f18593af3684ceee70922f6d5b439e7879d27f0d0a8f49b73ff2b1"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003694267693433",
+            "fraction_sha256": "c28c6718f5683128eab899a0975ed5617f8b519ae260ece8a00ff7761ef8ce75"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.086742944183047",
+            "fraction_sha256": "99c3b2fb77f18593af3684ceee70922f6d5b439e7879d27f0d0a8f49b73ff2b1"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              4
+            ],
+            "family": "quantized_count",
+            "labels": 4,
+            "risk": {
+              "decimal": "0.076364223291868",
+              "fraction_sha256": "b9cd3fd21d4bf3c781e9d520ffce839de83bf02a73f6dc32333ceddf996d2e12"
+            }
+          },
+          "bits": 2,
+          "family_best": {
+            "prefix": {
+              "detail": [
+                2
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.099001467741970",
+                "fraction_sha256": "e21cd89f55b6b177b0666c657705a6118646bbf61429bc1cf502462c8adbb0a5"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                4
+              ],
+              "labels": 4,
+              "risk": {
+                "decimal": "0.076364223291868",
+                "fraction_sha256": "b9cd3fd21d4bf3c781e9d520ffce839de83bf02a73f6dc32333ceddf996d2e12"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003692462970573",
+            "fraction_sha256": "4d3fe4838386748e4b54db5e3e07bc33226af12f1400ef5efd9e1d4cb5355fba"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.076364223291868",
+            "fraction_sha256": "b9cd3fd21d4bf3c781e9d520ffce839de83bf02a73f6dc32333ceddf996d2e12"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              8
+            ],
+            "family": "quantized_count",
+            "labels": 8,
+            "risk": {
+              "decimal": "0.069030326734010",
+              "fraction_sha256": "644f2167c66eae157c103619bbd12c5bb9ef144d4fc45a350176e99cc499a85c"
+            }
+          },
+          "bits": 3,
+          "family_best": {
+            "prefix": {
+              "detail": [
+                3
+              ],
+              "labels": 8,
+              "risk": {
+                "decimal": "0.085582412880525",
+                "fraction_sha256": "7ed0c48e895fc364f33884cd985d7afa3fb555dd08eda14dbe8ebef7d44cf3e4"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                8
+              ],
+              "labels": 8,
+              "risk": {
+                "decimal": "0.069030326734010",
+                "fraction_sha256": "644f2167c66eae157c103619bbd12c5bb9ef144d4fc45a350176e99cc499a85c"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003688853524854",
+            "fraction_sha256": "c658cf724627ce360d83a310e6d87f857d5cebee029fa1c62c5a2f86db9facc1"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.069030326734010",
+            "fraction_sha256": "644f2167c66eae157c103619bbd12c5bb9ef144d4fc45a350176e99cc499a85c"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              12
+            ],
+            "family": "block_counts",
+            "labels": 13,
+            "risk": {
+              "decimal": "0.064462690844785",
+              "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+            }
+          },
+          "bits": 4,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                12
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            },
+            "prefix": {
+              "detail": [
+                4
+              ],
+              "labels": 16,
+              "risk": {
+                "decimal": "0.073098740424311",
+                "fraction_sha256": "8081256c457e37c95e266a4f50f45d962925e4f963826ea1df46f510b1c2a220"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003681634633416",
+            "fraction_sha256": "a0404fd49d98ffd01d0b69d7ee0f759f84c5e48b631ad8dc99ed084adb294542"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.064462690844785",
+            "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1,
+              11
+            ],
+            "family": "block_counts",
+            "labels": 24,
+            "risk": {
+              "decimal": "0.056911479998937",
+              "fraction_sha256": "d21f8b711b21e44405e8cb25df72efa264c98d0165662feb39eb23319741f2d1"
+            }
+          },
+          "bits": 5,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                11
+              ],
+              "labels": 24,
+              "risk": {
+                "decimal": "0.056911479998937",
+                "fraction_sha256": "d21f8b711b21e44405e8cb25df72efa264c98d0165662feb39eb23319741f2d1"
+              }
+            },
+            "prefix": {
+              "detail": [
+                5
+              ],
+              "labels": 32,
+              "risk": {
+                "decimal": "0.061486771168010",
+                "fraction_sha256": "621dd19c0cde8254460e3742c40ab46eed02ee0723e8f0f717173ae0de1f82a0"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003667196850540",
+            "fraction_sha256": "3746c807d8ae8d100ecb0be1bd1fe790539a41c48bf7253b41ebdbd2af7a230a"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.056911479998937",
+            "fraction_sha256": "d21f8b711b21e44405e8cb25df72efa264c98d0165662feb39eb23319741f2d1"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1,
+              2,
+              9
+            ],
+            "family": "block_counts",
+            "labels": 60,
+            "risk": {
+              "decimal": "0.048703741761238",
+              "fraction_sha256": "222043622890c135433e3129ef25195739ab76059b700a39417715ea5f9926ab"
+            }
+          },
+          "bits": 6,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                2,
+                9
+              ],
+              "labels": 60,
+              "risk": {
+                "decimal": "0.048703741761238",
+                "fraction_sha256": "222043622890c135433e3129ef25195739ab76059b700a39417715ea5f9926ab"
+              }
+            },
+            "prefix": {
+              "detail": [
+                6
+              ],
+              "labels": 64,
+              "risk": {
+                "decimal": "0.050689133809900",
+                "fraction_sha256": "80a046512df7ac6e2e67afda67ef0a11c36e595d56197e3ced779f5eeb07b36c"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003638321284787",
+            "fraction_sha256": "845ca722bdade93a377a06696321c1ba1c36e267634c8967a4f4c9f60b6d1fe1"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.048703741761238",
+            "fraction_sha256": "222043622890c135433e3129ef25195739ab76059b700a39417715ea5f9926ab"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              7
+            ],
+            "family": "prefix",
+            "labels": 128,
+            "risk": {
+              "decimal": "0.040653046973617",
+              "fraction_sha256": "e846409c035ca93bbb4996020fa61f8b37b166e9b45e2153b367e8a8a63f2bef"
+            }
+          },
+          "bits": 7,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                3,
+                7
+              ],
+              "labels": 128,
+              "risk": {
+                "decimal": "0.041811902494743",
+                "fraction_sha256": "00efb3466d039b600b6714fd0b655468aa0973cb3a7aec8ea56375dffee30891"
+              }
+            },
+            "prefix": {
+              "detail": [
+                7
+              ],
+              "labels": 128,
+              "risk": {
+                "decimal": "0.040653046973617",
+                "fraction_sha256": "e846409c035ca93bbb4996020fa61f8b37b166e9b45e2153b367e8a8a63f2bef"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003580570153283",
+            "fraction_sha256": "56290c33c274fcb6d546b8f4fb3a373ec69216219436f1adf5e86bf77a046b2a"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.040653046973617",
+            "fraction_sha256": "e846409c035ca93bbb4996020fa61f8b37b166e9b45e2153b367e8a8a63f2bef"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              7
+            ],
+            "family": "block_counts",
+            "labels": 256,
+            "risk": {
+              "decimal": "0.030263964966722",
+              "fraction_sha256": "fe4ce58b6bbef6f0f71067e257d39bdeae7142d618dd670f7b5eb2b9087c4fad"
+            }
+          },
+          "bits": 8,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                7
+              ],
+              "labels": 256,
+              "risk": {
+                "decimal": "0.030263964966722",
+                "fraction_sha256": "fe4ce58b6bbef6f0f71067e257d39bdeae7142d618dd670f7b5eb2b9087c4fad"
+              }
+            },
+            "prefix": {
+              "detail": [
+                8
+              ],
+              "labels": 256,
+              "risk": {
+                "decimal": "0.031327870982467",
+                "fraction_sha256": "082ba133720ae449d05c47af4af6e39754ed343ec4705ef93aac799ba220a4d8"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003465067890274",
+            "fraction_sha256": "6aa7386577329cb304f86ba5ce3298c5afa9a0c3bbec3e8f6636522f2f164914"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.030263964966722",
+            "fraction_sha256": "fe4ce58b6bbef6f0f71067e257d39bdeae7142d618dd670f7b5eb2b9087c4fad"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              9
+            ],
+            "family": "prefix",
+            "labels": 512,
+            "risk": {
+              "decimal": "0.022661929386296",
+              "fraction_sha256": "0b547aeda32b29e0f96b12a74b2b0543803435b256c432cf8ab2ffc740bac55e"
+            }
+          },
+          "bits": 9,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                6
+              ],
+              "labels": 448,
+              "risk": {
+                "decimal": "0.024401568462614",
+                "fraction_sha256": "63e3ed2c77e85b015e623daa32bdae331b7b1a48ceb557690b8ea89366ebf347"
+              }
+            },
+            "prefix": {
+              "detail": [
+                9
+              ],
+              "labels": 512,
+              "risk": {
+                "decimal": "0.022661929386296",
+                "fraction_sha256": "0b547aeda32b29e0f96b12a74b2b0543803435b256c432cf8ab2ffc740bac55e"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.003234063364256",
+            "fraction_sha256": "ac474cbf8beca9cee71e6ca568c8049e21ed283979b79a906719b934668cf0b0"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.022661929386296",
+            "fraction_sha256": "0b547aeda32b29e0f96b12a74b2b0543803435b256c432cf8ab2ffc740bac55e"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              10
+            ],
+            "family": "prefix",
+            "labels": 1024,
+            "risk": {
+              "decimal": "0.014598600240911",
+              "fraction_sha256": "abfb2d94cbbb314566ebfb2cb2473c40f63d6abf9e90538c20da55f3366daea8"
+            }
+          },
+          "bits": 10,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                3,
+                3
+              ],
+              "labels": 1024,
+              "risk": {
+                "decimal": "0.017843701162902",
+                "fraction_sha256": "524d2aad49f6a89ad97b3fa98e0aa6a7cc2ed9c99fa224e47c3783c864f49c2f"
+              }
+            },
+            "prefix": {
+              "detail": [
+                10
+              ],
+              "labels": 1024,
+              "risk": {
+                "decimal": "0.014598600240911",
+                "fraction_sha256": "abfb2d94cbbb314566ebfb2cb2473c40f63d6abf9e90538c20da55f3366daea8"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.002772054312219",
+            "fraction_sha256": "89a1bcee18e7a668481f6fbd75161230622f9bd9c833b430cbe3f0970111fccf"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.014598600240911",
+            "fraction_sha256": "abfb2d94cbbb314566ebfb2cb2473c40f63d6abf9e90538c20da55f3366daea8"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              11
+            ],
+            "family": "prefix",
+            "labels": 2048,
+            "risk": {
+              "decimal": "0.007071677140068",
+              "fraction_sha256": "40b183081127bfe7a37752e0aae383d84764666d6434be006daf38a3e997af5d"
+            }
+          },
+          "bits": 11,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                3
+              ],
+              "labels": 2048,
+              "risk": {
+                "decimal": "0.008529384358192",
+                "fraction_sha256": "2ab9d51b2153238ee6592b12d1bf5fc80e4f85b271778e606f92b160cd74f8d7"
+              }
+            },
+            "prefix": {
+              "detail": [
+                11
+              ],
+              "labels": 2048,
+              "risk": {
+                "decimal": "0.007071677140068",
+                "fraction_sha256": "40b183081127bfe7a37752e0aae383d84764666d6434be006daf38a3e997af5d"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.001848036208146",
+            "fraction_sha256": "476609358ea46982ea0fe2d80764549e67e11b8deb8c806dc56ae5060ca33e0b"
+          },
+          "optimal_partition_hex": null,
+          "status": "CERTIFIED_INTERVAL",
+          "upper": {
+            "decimal": "0.007071677140068",
+            "fraction_sha256": "40b183081127bfe7a37752e0aae383d84764666d6434be006daf38a3e997af5d"
+          }
+        },
+        {
+          "best_structured": {
+            "detail": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "family": "block_counts",
+            "labels": 4096,
+            "risk": {
+              "decimal": "0.000000000000000",
+              "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+            }
+          },
+          "bits": 12,
+          "family_best": {
+            "block_counts": {
+              "detail": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "labels": 4096,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "prefix": {
+              "detail": [
+                12
+              ],
+              "labels": 4096,
+              "risk": {
+                "decimal": "0.000000000000000",
+                "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+              }
+            },
+            "quantized_count": {
+              "detail": [
+                13
+              ],
+              "labels": 13,
+              "risk": {
+                "decimal": "0.064462690844785",
+                "fraction_sha256": "67f497dbf3524f79f044b7afb5a546e30b0b03327090ae1244e61484fcd339b3"
+              }
+            }
+          },
+          "lower": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          },
+          "optimal_partition_hex": null,
+          "status": "EXACT",
+          "upper": {
+            "decimal": "0.000000000000000",
+            "fraction_sha256": "a93875fe509ac2fae0e0939d3ec71c4d978244c7398dd7185ca68c393426a5a6"
+          }
+        }
+      ],
+      "structured_candidates": 103
+    }
+  ],
+  "cq04_authorization": "HEADROOM_BLOCKED",
+  "new_neural_roots": 0,
+  "protocol_commit": "35e033e5986f7739f1bf22a3cc127ddb47dce0de",
+  "schema": "bb-cq06-frontier-v1",
+  "source_only": true,
+  "source_sha256": {
+    "PROTOCOL.md": "57b0b234c23489596b15e4d42890ceed8a05f2541a6a5a8c5469a85c1006d55a",
+    "frontier.py": "3ff10cff24334b34dee53893cf8a0cf36fddb9aec455632548610cb2d100ea63",
+    "test_frontier.py": "6a73eff3dbeeb02ea38ba2687a42c78b63bc0817155bbd607c157f4f13a38fa3"
+  },
+  "status": "FINITE_DEVELOPMENT"
+}

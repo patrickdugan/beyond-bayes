@@ -60,7 +60,7 @@ Read the [December research assessment](docs/ASSESSMENT.md) for evidence grades,
 
 ## Active experiment
 
-[BB-CQ-06 protocol](experiments/bb_cq06/PROTOCOL.md): exact small-domain optima and certified finite-memory bounds under delayed schedule disclosure. This development study does not change CQ04's authorization verdict.
+[BB-CQ-06 protocol](experiments/bb_cq06/PROTOCOL.md): exact small-domain optima and certified finite-memory bounds under delayed schedule disclosure. [Results](experiments/bb_cq06/RESULTS.md) now give globally optimal small-domain partitions and certified bounds for the 12-slot case. At eight bits the best registered code has excess Brier 0.030263964966722; the exact optimum remains within the certified interval. This development study does not change CQ04's authorization verdict.
 
 ## License
 

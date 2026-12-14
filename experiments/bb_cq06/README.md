@@ -10,7 +10,7 @@ Run from this folder:
 
 ~~~sh
 python -m unittest test_frontier -v
-python frontier.py --output /tmp/cq06-frontier-v1.json
+python frontier.py --check results/frontier_v1.json
 ~~~
 
-The committed receipt will be added only after the source freeze has executed. No neural checkpoint, protected roots, external packages or action authority are required.
+See [RESULTS.md](RESULTS.md) and the [committed exact receipt](results/frontier_v1.json). The twelve-slot intermediate frontier is bounded rather than globally optimized; n<=3 and the registered n=4 one-bit case have exact optima. No neural checkpoint, protected roots, external packages or action authority are required.

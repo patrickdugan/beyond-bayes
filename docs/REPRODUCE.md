@@ -54,3 +54,9 @@ The source-only CQ04 and CQ05 checks require neither PyTorch nor a model checkpo
 ## Active BB-CQ-06
 
 From the repository root, enter `experiments/bb_cq06/`; follow its [protocol](../experiments/bb_cq06/PROTOCOL.md). This experiment uses Python's standard library and has its own runner, tests, and receipt.
+
+~~~sh
+cd experiments/bb_cq06
+python -m unittest test_frontier -v
+python frontier.py --check results/frontier_v1.json
+~~~

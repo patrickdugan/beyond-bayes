@@ -65,3 +65,5 @@ The name Beyond Bayes can stay. Its defensible meaning is expanding the evidence
 ## Subsequent layout migration
 
 The user requested a cleaner presentation after the initial audit. The complete audited baseline now lives at `archive/ace_v010_cq05/`, with its original Git tree SHA `45b100b2707593c4d77e01c640e502273b8ae740`. Current docs and new experiments are separate. Run historical commands inside the archive; root-level legacy CLI paths intentionally change. The prior assessment above describes the pre-migration tree.
+
+BB-CQ-06 subsequently executed the registered development protocol, reporting exact small-domain optima and certified twelve-slot bounds. See [the result](../experiments/bb_cq06/RESULTS.md). The original proposal above is retained for chronology.

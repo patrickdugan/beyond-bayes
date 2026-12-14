@@ -29,7 +29,7 @@ Earlier v0.2 materials: [README](../archive/ace_v010_cq05/history/README_v0_2.md
 
 ## Active research
 
-[BB-CQ-06](../experiments/bb_cq06/PROTOCOL.md) studies the approximate information/risk frontier. Its code and receipts live with its protocol, independent of historical source hashes.
+[BB-CQ-06](../experiments/bb_cq06/PROTOCOL.md) studies the approximate information/risk frontier. Its [results](../experiments/bb_cq06/RESULTS.md) give exact small-domain optima and twelve-slot certified intervals. Code and receipts live with the protocol, independent of historical source hashes.
 
 ## Separate open proposals at audit time
 

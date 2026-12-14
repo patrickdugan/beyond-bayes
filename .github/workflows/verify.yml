@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - name: Verify immutable archive tree
+        run: test "$(git rev-parse HEAD:archive/ace_v010_cq05)" = 45b100b2707593c4d77e01c640e502273b8ae740
       - run: python -m pip install -r requirements.txt
       - run: python -m unittest discover -v
       - name: Independent exact continuation-quotient receipt replay
