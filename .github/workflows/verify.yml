@@ -185,3 +185,37 @@ jobs:
           name: cq07-frontier-v1
           path: /tmp/cq07-frontier-v1.json
           if-no-files-found: error
+
+  cq08:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    defaults:
+      run:
+        working-directory: experiments/bb_cq08
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest test_gym -v
+      - name: Train or replay CQ08 finite decoder gym
+        run: |
+          if test -f results/pilot_v1.json; then
+            python gym.py --check results/pilot_v1.json --weights /tmp/cq08-weights.npz
+          else
+            python gym.py --output /tmp/cq08-pilot.json --weights /tmp/cq08-weights.npz
+            python -c 'import json; r=json.load(open("/tmp/cq08-pilot.json")); print("CQ08_META="+json.dumps({k:v for k,v in r.items() if k!="cases"},separators=(",",":"))); [print("CQ08_CASE="+json.dumps(c,separators=(",",":"))) for c in r["cases"]]'
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cq08-decoder-bundle
+          path: |
+            /tmp/cq08-weights.npz
+            /tmp/cq08-pilot.json
+            experiments/bb_cq08/results/pilot_v1.json
+          if-no-files-found: error
