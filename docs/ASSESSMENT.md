@@ -22,7 +22,7 @@
 - CQ05 six replacements: coarse Brier 0.170499060115450, full Brier 0.106036369270665; 72.288984% recovery after five individual old-value disclosures, 100% after six. A three-bit old-count message from an authenticated archive supports the exact endpoint. The archive and validation cannot be charged as zero.
 - CQ05 delayed named correction: 12 bits for all 4,096 old histories, or up to ten additional tag bits if the 13-valued posterior label is stored separately. Early disclosure allows a compact valid-count state. This is a zero-error worst-case finite-state claim.
 
-Sources: [v0.6 results](../RESULTS_V06.md), [v0.9 results](../RESULTS_V09.md), [CQ04 results](../research/bb_cq04_results_20261118.md), [CQ05 results](../research/bb_cq05_results_20261118.md).
+Sources: [v0.6 results](../archive/ace_v010_cq05/RESULTS_V06.md), [v0.9 results](../archive/ace_v010_cq05/RESULTS_V09.md), [CQ04 results](../archive/ace_v010_cq05/research/bb_cq04_results_20261118.md), [CQ05 results](../archive/ace_v010_cq05/research/bb_cq05_results_20261118.md).
 
 ## What is verified remotely
 
@@ -61,3 +61,7 @@ First compute exact small-n optima by partition enumeration or a certified optim
 A formalization of the delayed-subset separation lemma and its finite-state cardinality consequence is the highest-value next Lean target. The existing arithmetic module verifies only conditional count identities and one-step distinctness. For deployment-oriented ACE, the next proof/engineering obligations are physical pre-start information control and atomic rollover/action consumption, followed by distributed replica fault testing. They are independent of the CQ result.
 
 The name Beyond Bayes can stay. Its defensible meaning is expanding the evidence and future-information contract around Bayesian inference. A claim that the system supersedes optimal Bayes would require a different theorem and comparator.
+
+## Subsequent layout migration
+
+The user requested a cleaner presentation after the initial audit. The complete audited baseline now lives at `archive/ace_v010_cq05/`, with its original Git tree SHA `45b100b2707593c4d77e01c640e502273b8ae740`. Current docs and new experiments are separate. Run historical commands inside the archive; root-level legacy CLI paths intentionally change. The prior assessment above describes the pre-migration tree.

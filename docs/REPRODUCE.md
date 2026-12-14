@@ -1,12 +1,13 @@
 # Reproduction guide
 
-Run from the repository root. The audited source baseline is [abc89f73d223f00305eb0416a34fe5aee602494d](https://github.com/patrickdugan/beyond-bayes/commit/abc89f73d223f00305eb0416a34fe5aee602494d). The [November 18 main CI run](https://github.com/patrickdugan/beyond-bayes/actions/runs/44317626684) is the reference execution, including 300 passing tests in 29.017 seconds and successful Lean compilation. The source and receipt paths are intentionally unchanged in the December documentation cleanup.
+Run legacy commands from `archive/ace_v010_cq05/` (change into that directory first). The audited source baseline is [abc89f73d223f00305eb0416a34fe5aee602494d](https://github.com/patrickdugan/beyond-bayes/commit/abc89f73d223f00305eb0416a34fe5aee602494d). The [November 18 main CI run](https://github.com/patrickdugan/beyond-bayes/actions/runs/44317626684) is the reference execution, including 300 passing tests in 29.017 seconds and successful Lean compilation. The entire historical source tree is embedded as an unchanged Git subtree. Its internal relative paths and source hashes remain identical.
 
 ## Environment
 
-Python 3.13 and the root [requirements.txt](../requirements.txt) are sufficient for the regular suite. The reference Linux runner installed cryptography 47.0.0, cffi 2.1.1 and pycparser 3.12. The normal dependency range allows other compatible cryptography versions. For comparison with that run, use a dedicated virtual environment and the recorded versions.
+Python 3.13 and the root [requirements.txt](../archive/ace_v010_cq05/requirements.txt) are sufficient for the regular suite. The reference Linux runner installed cryptography 47.0.0, cffi 2.1.1 and pycparser 3.12. The normal dependency range allows other compatible cryptography versions. For comparison with that run, use a dedicated virtual environment and the recorded versions.
 
 ~~~sh
+cd archive/ace_v010_cq05
 python -m venv .venv
 # Activate the environment using your shell's normal command.
 python -m pip install -r requirements.txt
@@ -44,8 +45,12 @@ Install the toolchain in [lean-toolchain](../lean-toolchain) with elan, then run
 for file in lean/ACE/*.lean; do lean "$file" || exit 1; done
 ~~~
 
-See [Lean proof guide](../lean/README.md) for the formal scope. Current CI also scans the proof sources for sorry, axiom and unsafe tokens. A transitive axiom inventory is a proposed improvement, distinct from compilation and placeholder scanning.
+See [Lean proof guide](../docs/FORMAL.md) for the formal scope. Current CI also scans the proof sources for sorry, axiom and unsafe tokens. A transitive axiom inventory is a proposed improvement, distinct from compilation and placeholder scanning.
 
 ## Optional native GRU diagnostics
 
-The source-only CQ04 and CQ05 checks require neither PyTorch nor a model checkpoint. The native CQ02/CQ04 scripts use the original ECA-04 checkpoint from the [registered Control-Harness artifact](https://github.com/MoralityLabAI/Control-Harness/actions/runs/44145067899/artifacts/14355808052). Follow the [CQ02 note](../research/bb_cq02_revocable_bayes_eca04.md) and [CQ04 protocol](../research/bb_cq04_protocol.md) for hash verification, checkpoint arguments and public development-root selection. This external artifact is not bundled or fetched by the regular CI. Preserve the original held-out roots and avoid reporting a development replay as independent confirmation.
+The source-only CQ04 and CQ05 checks require neither PyTorch nor a model checkpoint. The native CQ02/CQ04 scripts use the original ECA-04 checkpoint from the [registered Control-Harness artifact](https://github.com/MoralityLabAI/Control-Harness/actions/runs/44145067899/artifacts/14355808052). Follow the [CQ02 note](../archive/ace_v010_cq05/research/bb_cq02_revocable_bayes_eca04.md) and [CQ04 protocol](../archive/ace_v010_cq05/research/bb_cq04_protocol.md) for hash verification, checkpoint arguments and public development-root selection. This external artifact is not bundled or fetched by the regular CI. Preserve the original held-out roots and avoid reporting a development replay as independent confirmation.
+
+## Active BB-CQ-06
+
+From the repository root, enter `experiments/bb_cq06/`; follow its [protocol](../experiments/bb_cq06/PROTOCOL.md). This experiment uses Python's standard library and has its own runner, tests, and receipt.

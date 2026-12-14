@@ -16,6 +16,9 @@ concurrency:
 jobs:
   python:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: archive/ace_v010_cq05
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,14 +44,14 @@ jobs:
         with:
           name: bb-cq04-source-bundle
           path: |
-            bb_cq04_core.py
-            bb_cq04_native.py
-            bb_cq04_exact.py
-            test_bb_cq04_core.py
-            revocable_bayes.py
-            continuation_quotient.py
-            amendment_memory.py
-            research/bb_cq04_protocol.md
+            archive/ace_v010_cq05/bb_cq04_core.py
+            archive/ace_v010_cq05/bb_cq04_native.py
+            archive/ace_v010_cq05/bb_cq04_exact.py
+            archive/ace_v010_cq05/test_bb_cq04_core.py
+            archive/ace_v010_cq05/revocable_bayes.py
+            archive/ace_v010_cq05/continuation_quotient.py
+            archive/ace_v010_cq05/amendment_memory.py
+            archive/ace_v010_cq05/research/bb_cq04_protocol.md
             /tmp/bb_cq04_exact_preflight.json
           if-no-files-found: error
           retention-days: 30
@@ -104,6 +107,9 @@ jobs:
         run: python benchmark_measurement.py --trials 5000 --seed 1010 --output /tmp/ace-v10-benchmark.json
   lean:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: archive/ace_v010_cq05
     steps:
       - uses: actions/checkout@v4
       - uses: leanprover/lean-action@v1

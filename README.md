@@ -10,20 +10,22 @@ ACE combines conditional e-processes, bounded-corruption inference, signed evide
 
 | Result | Evidence and boundary |
 | --- | --- |
-| Robust inference | ACE and policy-matched robust Bayes make identical decisions in the tested IID model with the same candidate set and corruption budget. [v0.6 results](RESULTS_V06.md) |
-| Correlated evidence | One shared latent bit represented by 24 signatures can cause 20% false authorization under a misspecified IID model with nominal alpha 5%. [v0.6 results](RESULTS_V06.md) |
-| Risk budgets | Across 20 independent attempts a fresh 5% allowance yields 64.1514% false-open probability; a total 5% cap split across attempts yields 4.8830%. Preallocation peeking defeats the conditional premise. [v0.9 results](RESULTS_V09.md) |
-| Continuation memory | Named amendments distinguish histories that have the same current posterior. With 12 old bits and a delayed schedule, exact self-contained correction requires 4,096 retained states; the initial posterior has 13 labels. [BB-CQ-05 mathematics](research/bb_cq05_mathematics.md) |
-| Calibration | In the six-replacement model, five individual old-value disclosures recover 72.288984% of the coarse-to-full Brier gap. A verified old corrected-slot total conveys sufficient numeric information in three bits; archive costs are separate. [BB-CQ-05 results](research/bb_cq05_results_20261118.md) |
-| Learned-state evidence | CQ04 authorization-cost headroom was 0.00620676 against the 0.02 registered minimum (HEADROOM_BLOCKED). Native GRU results are development diagnostics. [BB-CQ-04 results](research/bb_cq04_results_20261118.md) |
+| Robust inference | ACE and policy-matched robust Bayes make identical decisions in the tested IID model with the same candidate set and corruption budget. [v0.6 results](archive/ace_v010_cq05/RESULTS_V06.md) |
+| Correlated evidence | One shared latent bit represented by 24 signatures can cause 20% false authorization under a misspecified IID model with nominal alpha 5%. [v0.6 results](archive/ace_v010_cq05/RESULTS_V06.md) |
+| Risk budgets | Across 20 independent attempts a fresh 5% allowance yields 64.1514% false-open probability; a total 5% cap split across attempts yields 4.8830%. Preallocation peeking defeats the conditional premise. [v0.9 results](archive/ace_v010_cq05/RESULTS_V09.md) |
+| Continuation memory | Named amendments distinguish histories that have the same current posterior. With 12 old bits and a delayed schedule, exact self-contained correction requires 4,096 retained states; the initial posterior has 13 labels. [BB-CQ-05 mathematics](archive/ace_v010_cq05/research/bb_cq05_mathematics.md) |
+| Calibration | In the six-replacement model, five individual old-value disclosures recover 72.288984% of the coarse-to-full Brier gap. A verified old corrected-slot total conveys sufficient numeric information in three bits; archive costs are separate. [BB-CQ-05 results](archive/ace_v010_cq05/research/bb_cq05_results_20261118.md) |
+| Learned-state evidence | CQ04 authorization-cost headroom was 0.00620676 against the 0.02 registered minimum (HEADROOM_BLOCKED). Native GRU results are development diagnostics. [BB-CQ-04 results](archive/ace_v010_cq05/research/bb_cq04_results_20261118.md) |
 
 The system-level contribution is auditable evidence and decision contracts. The continuation track studies dynamic sufficiency within a Bayesian probability model, including the information lost when an amendment schedule is revealed after compression.
 
 ## Quick start
 
-Use Python 3.13 from the repository root.
+Use Python 3.13. The exact historical stack is a standalone snapshot under `archive/ace_v010_cq05/`.
+
 
 ~~~sh
+cd archive/ace_v010_cq05
 python -m pip install -r requirements.txt
 python -m unittest discover -q
 python bb_cq05_exact.py --check results/bb_cq05_exact_v1.json
@@ -33,18 +35,32 @@ python verify_measurement.py /tmp/ace-v10.json --pins /tmp/ace-v10-pins.json
 
 See [reproduction instructions](docs/REPRODUCE.md) for all five exact receipts, Lean and optional native checkpoint experiments. Demo keys and measurement values are synthetic; their pins illustrate verification mechanics and must never be used for real assets.
 
+## Directory layout
+
+| Directory | Purpose |
+| --- | --- |
+| [docs/](docs/) | Current research narrative, assessment, formal proof guide and reproducibility |
+| [experiments/bb_cq06/](experiments/bb_cq06/) | Active approximate continuation-memory frontier |
+| [archive/ace_v010_cq05/](archive/ace_v010_cq05/) | Complete, byte-identical November 18 research tree including source, results, vectors and old documentation |
+
+The frozen archive retains its original internal paths so source-hashed receipts can replay unchanged. Historical commands now run from that directory. The [original tree](https://github.com/patrickdugan/beyond-bayes/tree/abc89f73d223f00305eb0416a34fe5aee602494d) remains addressable by commit.
+
 ## Repository guide
 
 | Area | Entry points |
 | --- | --- |
-| Inference and adversarial sources | [ace.py](ace.py), [conditional.py](conditional.py), [robust.py](robust.py), [clustered.py](clustered.py), [provenance.py](provenance.py) |
-| Witness and certificate verification | [witnessed.py](witnessed.py), [anchor.py](anchor.py), [clustered_certificate.py](clustered_certificate.py), [independent_cluster_verifier.py](independent_cluster_verifier.py) |
-| Risk scope and measurement | [campaign.py](campaign.py), [scope.py](scope.py), [root_registry.py](root_registry.py), [measurement_start.py](measurement_start.py), [verify_measurement.py](verify_measurement.py) |
-| Dynamic information and Bayesian revision | [continuation_quotient.py](continuation_quotient.py), [revocable_bayes.py](revocable_bayes.py), [amendment_memory.py](amendment_memory.py), [posterior_recovery.py](posterior_recovery.py) |
-| Formal contracts | [Lean proof guide](lean/README.md) |
-| Evidence and history | [Research index](docs/RESEARCH_INDEX.md), [results/](results/), [vectors/](vectors/), [history/](history/) |
+| Inference and adversarial sources | [ace.py](archive/ace_v010_cq05/ace.py), [conditional.py](archive/ace_v010_cq05/conditional.py), [robust.py](archive/ace_v010_cq05/robust.py), [clustered.py](archive/ace_v010_cq05/clustered.py), [provenance.py](archive/ace_v010_cq05/provenance.py) |
+| Witness and certificate verification | [witnessed.py](archive/ace_v010_cq05/witnessed.py), [anchor.py](archive/ace_v010_cq05/anchor.py), [clustered_certificate.py](archive/ace_v010_cq05/clustered_certificate.py), [independent_cluster_verifier.py](archive/ace_v010_cq05/independent_cluster_verifier.py) |
+| Risk scope and measurement | [campaign.py](archive/ace_v010_cq05/campaign.py), [scope.py](archive/ace_v010_cq05/scope.py), [root_registry.py](archive/ace_v010_cq05/root_registry.py), [measurement_start.py](archive/ace_v010_cq05/measurement_start.py), [verify_measurement.py](archive/ace_v010_cq05/verify_measurement.py) |
+| Dynamic information and Bayesian revision | [continuation_quotient.py](archive/ace_v010_cq05/continuation_quotient.py), [revocable_bayes.py](archive/ace_v010_cq05/revocable_bayes.py), [amendment_memory.py](archive/ace_v010_cq05/amendment_memory.py), [posterior_recovery.py](archive/ace_v010_cq05/posterior_recovery.py) |
+| Formal contracts | [Lean proof guide](docs/FORMAL.md) |
+| Evidence and history | [Research index](docs/RESEARCH_INDEX.md), [results/](archive/ace_v010_cq05/results), [vectors/](archive/ace_v010_cq05/vectors), [history/](archive/ace_v010_cq05/history) |
 
 Read the [December research assessment](docs/ASSESSMENT.md) for evidence grades, blockers, and proposed next experiments. The [previous README](https://github.com/patrickdugan/beyond-bayes/blob/abc89f73d223f00305eb0416a34fe5aee602494d/README.md) remains available verbatim at its original commit, including earlier version-specific commands and related-work links.
+
+## Active experiment
+
+[BB-CQ-06 protocol](experiments/bb_cq06/PROTOCOL.md): exact small-domain optima and certified finite-memory bounds under delayed schedule disclosure. This development study does not change CQ04's authorization verdict.
 
 ## License
 
