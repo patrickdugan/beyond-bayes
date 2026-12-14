@@ -1,0 +1,151 @@
+{
+  "cache_sha256": "61cfb57dd570d733941b7230d697ab0ee579be40f0f4fab4b740dc6303f4902d",
+  "cq04_authorization": "HEADROOM_BLOCKED",
+  "dataset_tag": "b8_adaptive_prefix",
+  "decode_desc_npu_seconds": 23.359,
+  "decode_null_npu_seconds": 25.438,
+  "description_prompt": "Epistemic Bayesian revision decoder residual linear layer mapping compressed 8-bit memory state and retained correction mask features to calibrated 3-class posterior probabilities.",
+  "encode_npu_seconds": 18.343,
+  "hardware": "AMD Ryzen AI XDNA2 (aie2p, 0 MiB discrete GPU VRAM)",
+  "load_seconds": 1.391,
+  "note": "Forward encode/decode and description steering run 100% on XDNA2 NPU (0 MiB GPU VRAM); gradient-based latent optimization over z requires PyTorch VJP autograd.",
+  "qwen_npu_dir_name": "qwen3-embedding-8b-npu",
+  "qwen_npu_manifest_sha256": "649357d61ef81364adab79cb431dfbcafb08422b0d3c8eb60616adc49e49e115",
+  "schema": "cq08-theta01-theta1b-npu-audit-v1",
+  "scores": {
+    "base_core_frozen_head": {
+      "dev": {
+        "A_sampled": 0.5399036407470703,
+        "D": 0.028140340165994926,
+        "rows": 2048,
+        "total_estimate": 0.5680439809130653
+      },
+      "test": {
+        "A_sampled": 0.5404325723648071,
+        "D": 0.02819684844895204,
+        "rows": 2048,
+        "total_estimate": 0.5686294208137592
+      },
+      "train": {
+        "A_sampled": 0.5403780341148376,
+        "D": 0.028249619429061512,
+        "rows": 8192,
+        "total_estimate": 0.5686276535438992
+      }
+    },
+    "base_core_trained_head_512": {
+      "dev": {
+        "A_sampled": 0.4097379446029663,
+        "D": 0.028140340165994926,
+        "rows": 2048,
+        "total_estimate": 0.43787828476896123
+      },
+      "test": {
+        "A_sampled": 0.4183422327041626,
+        "D": 0.02819684844895204,
+        "rows": 2048,
+        "total_estimate": 0.44653908115311464
+      },
+      "train": {
+        "A_sampled": 0.41246289014816284,
+        "D": 0.028249619429061512,
+        "rows": 8192,
+        "total_estimate": 0.44071250957722435
+      }
+    },
+    "npu_desc_steered_frozen_head": {
+      "dev": {
+        "A_sampled": 0.5382408499717712,
+        "D": 0.028140340165994926,
+        "rows": 2048,
+        "total_estimate": 0.5663811901377662
+      },
+      "test": {
+        "A_sampled": 0.5372470021247864,
+        "D": 0.02819684844895204,
+        "rows": 2048,
+        "total_estimate": 0.5654438505737385
+      },
+      "train": {
+        "A_sampled": 0.5378226041793823,
+        "D": 0.028249619429061512,
+        "rows": 8192,
+        "total_estimate": 0.5660722236084439
+      }
+    },
+    "npu_desc_steered_trained_head_512": {
+      "dev": {
+        "A_sampled": 0.4037091135978699,
+        "D": 0.028140340165994926,
+        "rows": 2048,
+        "total_estimate": 0.4318494537638648
+      },
+      "test": {
+        "A_sampled": 0.41231828927993774,
+        "D": 0.02819684844895204,
+        "rows": 2048,
+        "total_estimate": 0.4405151377288898
+      },
+      "train": {
+        "A_sampled": 0.40583017468452454,
+        "D": 0.028249619429061512,
+        "rows": 8192,
+        "total_estimate": 0.43407979411358605
+      }
+    },
+    "rand_norm_matched_frozen_head": {
+      "dev": {
+        "A_sampled": 0.5462060570716858,
+        "D": 0.028140340165994926,
+        "rows": 2048,
+        "total_estimate": 0.5743463972376808
+      },
+      "test": {
+        "A_sampled": 0.549038827419281,
+        "D": 0.02819684844895204,
+        "rows": 2048,
+        "total_estimate": 0.5772356758682331
+      },
+      "train": {
+        "A_sampled": 0.5476932525634766,
+        "D": 0.028249619429061512,
+        "rows": 8192,
+        "total_estimate": 0.5759428719925381
+      }
+    },
+    "rand_norm_matched_trained_head_512": {
+      "dev": {
+        "A_sampled": 0.38444313406944275,
+        "D": 0.028140340165994926,
+        "rows": 2048,
+        "total_estimate": 0.4125834742354377
+      },
+      "test": {
+        "A_sampled": 0.39343246817588806,
+        "D": 0.02819684844895204,
+        "rows": 2048,
+        "total_estimate": 0.4216293166248401
+      },
+      "train": {
+        "A_sampled": 0.3871033489704132,
+        "D": 0.028249619429061512,
+        "rows": 8192,
+        "total_estimate": 0.4153529683994747
+      }
+    }
+  },
+  "seed": 101,
+  "theta_npu_dir_name": "theta-1b-npu",
+  "theta_npu_manifest_sha256": "d9cc8d793b22cebaa6d66feff03fce8a0c129e1b7c48f2fc28459cf5e467d1c2",
+  "weight_audit": {
+    "anchored_desc_delta_frob": 16.259447,
+    "anchored_desc_delta_rel_frob": 10.176079,
+    "raw_recon_cosine": -0.154762,
+    "raw_recon_rel_frob": 15.834749,
+    "shape": [
+      256,
+      256
+    ],
+    "w0_frob": 1.597811
+  }
+}

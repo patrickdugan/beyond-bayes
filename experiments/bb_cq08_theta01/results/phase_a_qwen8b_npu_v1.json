@@ -1,0 +1,144 @@
+{
+  "cq04_authorization": "HEADROOM_BLOCKED",
+  "dataset_tag": "b8_adaptive_prefix",
+  "qwen8b_npu_cached_adapters_256": {
+    "101": {
+      "scores": {
+        "frozen": {
+          "dev": {
+            "A_sampled": 0.5300307949152783,
+            "D": 0.028140340165994926,
+            "total_estimate": 0.5581711350812733
+          },
+          "test": {
+            "A_sampled": 0.5317410958329235,
+            "D": 0.02819684844895204,
+            "total_estimate": 0.5599379442818755
+          },
+          "train": {
+            "A_sampled": 0.5318959887399142,
+            "D": 0.028249619429061512,
+            "total_estimate": 0.5601456081689757
+          }
+        },
+        "head": {
+          "dev": {
+            "A_sampled": 0.40886456899333623,
+            "D": 0.028140340165994926,
+            "total_estimate": 0.43700490915933116
+          },
+          "test": {
+            "A_sampled": 0.4175383702326303,
+            "D": 0.02819684844895204,
+            "total_estimate": 0.44573521868158233
+          },
+          "train": {
+            "A_sampled": 0.4116016087268677,
+            "D": 0.028249619429061512,
+            "total_estimate": 0.4398512281559292
+          }
+        },
+        "rank8": {
+          "dev": {
+            "A_sampled": 0.14296228402994898,
+            "D": 0.028140340165994926,
+            "total_estimate": 0.1711026241959439
+          },
+          "test": {
+            "A_sampled": 0.16054456721323762,
+            "D": 0.02819684844895204,
+            "total_estimate": 0.18874141566218966
+          },
+          "train": {
+            "A_sampled": 0.1353997826386428,
+            "D": 0.028249619429061512,
+            "total_estimate": 0.1636494020677043
+          }
+        }
+      },
+      "weights_sha256": "b79f95747323b8d668747ef542f4010cce21498bfa8963c8cc8d6d26d98b1a5f"
+    },
+    "202": {
+      "scores": {
+        "frozen": {
+          "dev": {
+            "A_sampled": 0.5323141063238734,
+            "D": 0.028140340165994926,
+            "total_estimate": 0.5604544464898684
+          },
+          "test": {
+            "A_sampled": 0.5332582014257211,
+            "D": 0.02819684844895204,
+            "total_estimate": 0.5614550498746731
+          },
+          "train": {
+            "A_sampled": 0.5333444374351404,
+            "D": 0.028249619429061512,
+            "total_estimate": 0.5615940568642019
+          }
+        },
+        "head": {
+          "dev": {
+            "A_sampled": 0.40274396196580686,
+            "D": 0.028140340165994926,
+            "total_estimate": 0.4308843021318018
+          },
+          "test": {
+            "A_sampled": 0.4089008119100239,
+            "D": 0.02819684844895204,
+            "total_estimate": 0.43709766035897596
+          },
+          "train": {
+            "A_sampled": 0.4050404996733281,
+            "D": 0.028249619429061512,
+            "total_estimate": 0.4332901191023896
+          }
+        },
+        "rank8": {
+          "dev": {
+            "A_sampled": 0.1501508608848955,
+            "D": 0.028140340165994926,
+            "total_estimate": 0.1782912010508904
+          },
+          "test": {
+            "A_sampled": 0.16938100193645975,
+            "D": 0.02819684844895204,
+            "total_estimate": 0.19757785038541179
+          },
+          "train": {
+            "A_sampled": 0.1362046069356839,
+            "D": 0.028249619429061512,
+            "total_estimate": 0.1644542263647454
+          }
+        }
+      },
+      "weights_sha256": "c077af78119cc56fbb7d2d4a06ac9c6073e4ccfbd527144abfabc61ed347ce64"
+    }
+  },
+  "qwen8b_npu_provenance": {
+    "cache_sha256": "61cfb57dd570d733941b7230d697ab0ee579be40f0f4fab4b740dc6303f4902d",
+    "contexts_sha256": "af38ccde65ca9c52b79ff779e97f9febefc0cab618688c9d1a1ddc687c470cd5",
+    "device": "xdna2_npu",
+    "dim": 1024,
+    "dtype": "float32",
+    "embed_seconds": 2121.218,
+    "hardware": "AMD Ryzen AI XDNA2 (aie2p, 0 MiB discrete GPU VRAM)",
+    "load_seconds": 14.141,
+    "model_format": "xdna2_deli_q4_1_v1",
+    "model_id": "Qwen/Qwen3-Embedding-8B",
+    "npu_dispatches": 94176,
+    "npu_manifest_sha256": "649357d61ef81364adab79cb431dfbcafb08422b0d3c8eb60616adc49e49e115",
+    "npu_model_dir_name": "qwen3-embedding-8b-npu",
+    "pack_max_tokens": 512,
+    "pooling": "last-token EOS (<|endoftext|>); Matryoshka prefix slice; L2-normalized",
+    "prompt": "canonical legal context only",
+    "rows": 11881,
+    "schema": "cq08-offline-context-cache-npu-v1",
+    "stream_layers": false,
+    "tok_per_sec": 151.53,
+    "torch": "2.11.0+cu128",
+    "total_tokens": 321435
+  },
+  "schema": "cq08-theta01-phase-a-qwen8b-npu-v1",
+  "theta_executed": false
+}
